@@ -1,0 +1,1892 @@
+{
+  "wired": 190,
+  "pending": 0,
+  "variants": [
+    {
+      "variant": "bread-compact-wifi",
+      "target": "esp32s3",
+      "status": "wired_unverified",
+      "upstream_codecs": [
+        "NoAudioCodecDuplex",
+        "NoAudioCodecSimplex"
+      ],
+      "source_board": "bread-compact-wifi",
+      "hardware_verified": false
+    },
+    {
+      "variant": "bread-compact-wifi-128x64",
+      "target": "esp32s3",
+      "status": "wired_unverified",
+      "upstream_codecs": [
+        "NoAudioCodecDuplex",
+        "NoAudioCodecSimplex"
+      ],
+      "source_board": "bread-compact-wifi",
+      "hardware_verified": false
+    },
+    {
+      "variant": "bread-compact-wifi-lcd",
+      "target": "esp32s3",
+      "status": "wired_unverified",
+      "upstream_codecs": [
+        "NoAudioCodecDuplex",
+        "NoAudioCodecSimplex"
+      ],
+      "source_board": "bread-compact-wifi-lcd",
+      "hardware_verified": false
+    },
+    {
+      "variant": "bread-compact-esp32-lcd",
+      "target": "esp32",
+      "status": "wired_unverified",
+      "upstream_codecs": [
+        "NoAudioCodecDuplex",
+        "NoAudioCodecSimplex"
+      ],
+      "source_board": "bread-compact-esp32-lcd",
+      "hardware_verified": false
+    },
+    {
+      "variant": "bread-compact-wifi-s3cam",
+      "target": "esp32s3",
+      "status": "wired_unverified",
+      "upstream_codecs": [
+        "NoAudioCodecDuplex",
+        "NoAudioCodecSimplex"
+      ],
+      "source_board": "bread-compact-wifi-s3cam",
+      "hardware_verified": false
+    },
+    {
+      "variant": "chd-esp32s3-eye",
+      "target": "esp32s3",
+      "status": "wired_unverified",
+      "upstream_codecs": [
+        "Es8311AudioCodec"
+      ],
+      "source_board": "chd/chd-esp32s3-eye",
+      "hardware_verified": false
+    },
+    {
+      "variant": "chd-esp32s3-box",
+      "target": "esp32s3",
+      "status": "wired_unverified",
+      "upstream_codecs": [
+        "BoxAudioCodec"
+      ],
+      "source_board": "chd/chd-esp32s3-box",
+      "hardware_verified": false
+    },
+    {
+      "variant": "du-chatx",
+      "target": "esp32s3",
+      "status": "wired_unverified",
+      "upstream_codecs": [
+        "NoAudioCodecSimplex"
+      ],
+      "source_board": "du-chatx",
+      "hardware_verified": false
+    },
+    {
+      "variant": "esp-sparkbot",
+      "target": "esp32s3",
+      "status": "wired_unverified",
+      "upstream_codecs": [
+        "Es8311AudioCodec"
+      ],
+      "source_board": "espressif/esp-sparkbot",
+      "hardware_verified": false
+    },
+    {
+      "variant": "esp-box",
+      "target": "esp32s3",
+      "status": "wired_unverified",
+      "upstream_codecs": [
+        "BoxAudioCodec"
+      ],
+      "source_board": "espressif/esp32-s3-box",
+      "hardware_verified": false
+    },
+    {
+      "variant": "esp-box-3",
+      "target": "esp32s3",
+      "status": "wired_unverified",
+      "upstream_codecs": [
+        "BoxAudioCodec"
+      ],
+      "source_board": "espressif/esp32-s3-box-3",
+      "hardware_verified": false
+    },
+    {
+      "variant": "esp-box-lite",
+      "target": "esp32s3",
+      "status": "wired_unverified",
+      "upstream_codecs": [],
+      "source_board": "espressif/esp32-s3-box-lite",
+      "hardware_verified": false
+    },
+    {
+      "variant": "freenove-esp32s3-display-2.8-lcd",
+      "target": "esp32s3",
+      "status": "wired_unverified",
+      "upstream_codecs": [
+        "Es8311AudioCodec"
+      ],
+      "source_board": "freenove-esp32s3-display-2.8-lcd",
+      "hardware_verified": false
+    },
+    {
+      "variant": "genjutech-s3-1.54tft",
+      "target": "esp32s3",
+      "status": "wired_unverified",
+      "upstream_codecs": [
+        "Es8311AudioCodec"
+      ],
+      "source_board": "genjutech-s3-1.54tft",
+      "hardware_verified": false
+    },
+    {
+      "variant": "kevin-sp-v4-dev",
+      "target": "esp32s3",
+      "status": "wired_unverified",
+      "upstream_codecs": [
+        "Es8311AudioCodec"
+      ],
+      "source_board": "kevin/sp-v4-dev",
+      "hardware_verified": false
+    },
+    {
+      "variant": "labplus-ledong-v2",
+      "target": "esp32s3",
+      "status": "wired_unverified",
+      "upstream_codecs": [
+        "Es8388AudioCodec"
+      ],
+      "source_board": "labplus/ledong-v2",
+      "hardware_verified": false
+    },
+    {
+      "variant": "labplus-mpython-v3",
+      "target": "esp32s3",
+      "status": "wired_unverified",
+      "upstream_codecs": [
+        "Es8388AudioCodec"
+      ],
+      "source_board": "labplus/mpython-v3",
+      "hardware_verified": false
+    },
+    {
+      "variant": "lc-s3-wifi-1.54tft",
+      "target": "esp32s3",
+      "status": "wired_unverified",
+      "upstream_codecs": [
+        "Es8311AudioCodec"
+      ],
+      "source_board": "lc-s3-wifi-1.54tft",
+      "hardware_verified": false
+    },
+    {
+      "variant": "eda-tv-pro",
+      "target": "esp32s3",
+      "status": "wired_unverified",
+      "upstream_codecs": [
+        "NoAudioCodecDuplex",
+        "NoAudioCodecSimplex"
+      ],
+      "source_board": "lceda-course-examples/eda-tv-pro",
+      "hardware_verified": false
+    },
+    {
+      "variant": "lichuang-c3-dev",
+      "target": "esp32c3",
+      "status": "wired_unverified",
+      "upstream_codecs": [
+        "Es8311AudioCodec"
+      ],
+      "source_board": "lckfb/szpi-esp32c3",
+      "hardware_verified": false
+    },
+    {
+      "variant": "lichuang-dev",
+      "target": "esp32s3",
+      "status": "wired_unverified",
+      "upstream_codecs": [
+        "BoxAudioCodec"
+      ],
+      "source_board": "lckfb/szpi-esp32s3",
+      "hardware_verified": false
+    },
+    {
+      "variant": "minsi-k08-dual",
+      "target": "esp32s3",
+      "status": "wired_unverified",
+      "upstream_codecs": [
+        "NoAudioCodecSimplex"
+      ],
+      "source_board": "minsi-k08-dual",
+      "hardware_verified": false
+    },
+    {
+      "variant": "mixgo-nova",
+      "target": "esp32s3",
+      "status": "wired_unverified",
+      "upstream_codecs": [
+        "Es8374AudioCodec"
+      ],
+      "source_board": "mixgo-nova",
+      "hardware_verified": false
+    },
+    {
+      "variant": "xingzhi-abs-2.0",
+      "target": "esp32s3",
+      "status": "wired_unverified",
+      "upstream_codecs": [
+        "Es8311AudioCodec"
+      ],
+      "source_board": "nologo/xingzhi-abs-2.0",
+      "hardware_verified": false
+    },
+    {
+      "variant": "xingzhi-cube-1.54tft-ml307",
+      "target": "esp32s3",
+      "status": "wired_unverified",
+      "upstream_codecs": [
+        "NoAudioCodecSimplex"
+      ],
+      "source_board": "nologo/xingzhi-cube-1.54tft-ml307",
+      "hardware_verified": false
+    },
+    {
+      "variant": "xingzhi-cube-1.54tft-wifi",
+      "target": "esp32s3",
+      "status": "wired_unverified",
+      "upstream_codecs": [
+        "NoAudioCodecSimplex"
+      ],
+      "source_board": "nologo/xingzhi-cube-1.54tft-wifi",
+      "hardware_verified": false
+    },
+    {
+      "variant": "xingzhi-metal-1.54-wifi",
+      "target": "esp32s3",
+      "status": "wired_unverified",
+      "upstream_codecs": [
+        "Es8311AudioCodec"
+      ],
+      "source_board": "nologo/xingzhi-metal-1.54-wifi",
+      "hardware_verified": false
+    },
+    {
+      "variant": "nulllab-ai-vox-v3",
+      "target": "esp32s3",
+      "status": "wired_unverified",
+      "upstream_codecs": [],
+      "source_board": "nulllab-ai-vox-v3",
+      "hardware_verified": false
+    },
+    {
+      "variant": "quandong-s3-dev",
+      "target": "esp32s3",
+      "status": "wired_unverified",
+      "upstream_codecs": [
+        "Es8311AudioCodec"
+      ],
+      "source_board": "quandong/esp32-s3-spi-2.8",
+      "hardware_verified": false
+    },
+    {
+      "variant": "rymcu-bigsmart",
+      "target": "esp32s3",
+      "status": "wired_unverified",
+      "upstream_codecs": [
+        "BoxAudioCodec"
+      ],
+      "source_board": "rymcu/bigsmart",
+      "hardware_verified": false
+    },
+    {
+      "variant": "sp-esp32-s3-1.54-muma",
+      "target": "esp32s3",
+      "status": "wired_unverified",
+      "upstream_codecs": [
+        "Es8311AudioCodec"
+      ],
+      "source_board": "spotpear/sp-esp32-s3-1.54-muma",
+      "hardware_verified": false
+    },
+    {
+      "variant": "surfer-c3-1.14tft",
+      "target": "esp32c3",
+      "status": "wired_unverified",
+      "upstream_codecs": [
+        "Es8311AudioCodec"
+      ],
+      "source_board": "surfer-c3-1.14tft",
+      "hardware_verified": false
+    },
+    {
+      "variant": "esp32-c5-touch-lcd-1.69",
+      "target": "esp32c5",
+      "status": "wired_unverified",
+      "upstream_codecs": [
+        "Es8311AudioCodec"
+      ],
+      "source_board": "waveshare/esp32-c5-touch-lcd-1.69",
+      "hardware_verified": false
+    },
+    {
+      "variant": "esp32-c6-lcd-0.85",
+      "target": "esp32c6",
+      "status": "wired_unverified",
+      "upstream_codecs": [
+        "BoxAudioCodec"
+      ],
+      "source_board": "waveshare/esp32-c6-lcd-0.85",
+      "hardware_verified": false
+    },
+    {
+      "variant": "esp32-c6-lcd-1.69",
+      "target": "esp32c6",
+      "status": "wired_unverified",
+      "upstream_codecs": [
+        "Es8311AudioCodec"
+      ],
+      "source_board": "waveshare/esp32-c6-lcd-1.69",
+      "hardware_verified": false
+    },
+    {
+      "variant": "esp32-c6-touch-lcd-1.54",
+      "target": "esp32c6",
+      "status": "wired_unverified",
+      "upstream_codecs": [
+        "BoxAudioCodec"
+      ],
+      "source_board": "waveshare/esp32-c6-touch-lcd-1.54",
+      "hardware_verified": false
+    },
+    {
+      "variant": "esp32-c6-touch-lcd-1.83",
+      "target": "esp32c6",
+      "status": "wired_unverified",
+      "upstream_codecs": [
+        "BoxAudioCodec"
+      ],
+      "source_board": "waveshare/esp32-c6-touch-lcd-1.83",
+      "hardware_verified": false
+    },
+    {
+      "variant": "esp32-s3-touch-lcd-1.83",
+      "target": "esp32s3",
+      "status": "wired_unverified",
+      "upstream_codecs": [
+        "BoxAudioCodec"
+      ],
+      "source_board": "waveshare/esp32-s3-touch-lcd-1.83",
+      "hardware_verified": false
+    },
+    {
+      "variant": "esp32-s3-touch-lcd-3.5",
+      "target": "esp32s3",
+      "status": "wired_unverified",
+      "upstream_codecs": [
+        "Es8311AudioCodec"
+      ],
+      "source_board": "waveshare/esp32-s3-touch-lcd-3.5",
+      "hardware_verified": false
+    },
+    {
+      "variant": "esp32-touch-lcd-3.5",
+      "target": "esp32",
+      "status": "wired_unverified",
+      "upstream_codecs": [
+        "Es8311AudioCodec"
+      ],
+      "source_board": "waveshare/esp32-touch-lcd-3.5",
+      "hardware_verified": false
+    },
+    {
+      "variant": "esp32-cgc",
+      "target": "esp32",
+      "status": "wired_unverified",
+      "upstream_codecs": [
+        "NoAudioCodecDuplex",
+        "NoAudioCodecSimplex"
+      ],
+      "source_board": "wdmomo/esp32-cgc",
+      "hardware_verified": false
+    },
+    {
+      "variant": "esp32-cgc-144",
+      "target": "esp32",
+      "status": "wired_unverified",
+      "upstream_codecs": [
+        "NoAudioCodecSimplex"
+      ],
+      "source_board": "wdmomo/esp32-cgc-144",
+      "hardware_verified": false
+    },
+    {
+      "variant": "zhengchen-1.54tft-ml307",
+      "target": "esp32s3",
+      "status": "wired_unverified",
+      "upstream_codecs": [
+        "NoAudioCodecSimplex"
+      ],
+      "source_board": "zhengchen/1.54tft-ml307",
+      "hardware_verified": false
+    },
+    {
+      "variant": "zhengchen-1.54tft-wifi",
+      "target": "esp32s3",
+      "status": "wired_unverified",
+      "upstream_codecs": [
+        "NoAudioCodecSimplex"
+      ],
+      "source_board": "zhengchen/1.54tft-wifi",
+      "hardware_verified": false
+    },
+    {
+      "variant": "m5stack-cardputer",
+      "target": "esp32s3",
+      "status": "wired_unverified",
+      "upstream_codecs": [
+        "NoAudioCodec"
+      ],
+      "source_board": "m5stack/cardputer",
+      "hardware_verified": false
+    },
+    {
+      "variant": "m5stack-cardputer-adv",
+      "target": "esp32s3",
+      "status": "wired_unverified",
+      "upstream_codecs": [
+        "Es8311AudioCodec"
+      ],
+      "source_board": "m5stack/cardputer-adv",
+      "hardware_verified": false
+    },
+    {
+      "variant": "bread-compact-esp32",
+      "target": "esp32",
+      "status": "wired_unverified",
+      "upstream_codecs": [
+        "NoAudioCodecDuplex",
+        "NoAudioCodecSimplex"
+      ],
+      "source_board": "bread-compact-esp32",
+      "hardware_verified": false
+    },
+    {
+      "variant": "bread-compact-esp32-128x32",
+      "target": "esp32",
+      "status": "wired_unverified",
+      "upstream_codecs": [
+        "NoAudioCodecDuplex",
+        "NoAudioCodecSimplex"
+      ],
+      "source_board": "bread-compact-esp32",
+      "hardware_verified": false
+    },
+    {
+      "variant": "bread-compact-ml307",
+      "target": "esp32s3",
+      "status": "wired_unverified",
+      "upstream_codecs": [
+        "NoAudioCodecDuplex",
+        "NoAudioCodecSimplex"
+      ],
+      "source_board": "bread-compact-ml307",
+      "hardware_verified": false
+    },
+    {
+      "variant": "bread-compact-ml307-128x64",
+      "target": "esp32s3",
+      "status": "wired_unverified",
+      "upstream_codecs": [
+        "NoAudioCodecDuplex",
+        "NoAudioCodecSimplex"
+      ],
+      "source_board": "bread-compact-ml307",
+      "hardware_verified": false
+    },
+    {
+      "variant": "hu-087",
+      "target": "esp32s3",
+      "status": "wired_unverified",
+      "upstream_codecs": [
+        "NoAudioCodecSimplex"
+      ],
+      "source_board": "hu-087",
+      "hardware_verified": false
+    },
+    {
+      "variant": "kevin-box-2",
+      "target": "esp32s3",
+      "status": "wired_unverified",
+      "upstream_codecs": [
+        "BoxAudioCodec"
+      ],
+      "source_board": "kevin/box-2",
+      "hardware_verified": false
+    },
+    {
+      "variant": "eda-robot-pro",
+      "target": "esp32s3",
+      "status": "wired_unverified",
+      "upstream_codecs": [
+        "NoAudioCodecSimplex"
+      ],
+      "source_board": "lceda-course-examples/eda-robot-pro",
+      "hardware_verified": false
+    },
+    {
+      "variant": "xingzhi-cube-0.96oled-wifi",
+      "target": "esp32s3",
+      "status": "wired_unverified",
+      "upstream_codecs": [
+        "NoAudioCodecSimplex"
+      ],
+      "source_board": "nologo/xingzhi-cube-0.96oled-wifi",
+      "hardware_verified": false
+    },
+    {
+      "variant": "xingzhi-cube-0.96oled-ml307",
+      "target": "esp32s3",
+      "status": "wired_unverified",
+      "upstream_codecs": [
+        "NoAudioCodecSimplex"
+      ],
+      "source_board": "nologo/xingzhi-cube-0.96oled-ml307",
+      "hardware_verified": false
+    },
+    {
+      "variant": "xmini-c3",
+      "target": "esp32c3",
+      "status": "wired_unverified",
+      "upstream_codecs": [
+        "Es8311AudioCodec"
+      ],
+      "source_board": "xmini/c3",
+      "hardware_verified": false
+    },
+    {
+      "variant": "xmini-c3-v3",
+      "target": "esp32c3",
+      "status": "wired_unverified",
+      "upstream_codecs": [
+        "Es8311AudioCodec"
+      ],
+      "source_board": "xmini/c3-v3",
+      "hardware_verified": false
+    },
+    {
+      "variant": "movecall-cuican-esp32s3",
+      "target": "esp32s3",
+      "status": "wired_unverified",
+      "upstream_codecs": [
+        "Es8311AudioCodec"
+      ],
+      "source_board": "movecall/cuican-esp32s3",
+      "hardware_verified": false
+    },
+    {
+      "variant": "movecall-moji-esp32s3",
+      "target": "esp32s3",
+      "status": "wired_unverified",
+      "upstream_codecs": [
+        "Es8311AudioCodec"
+      ],
+      "source_board": "movecall/moji-esp32s3",
+      "hardware_verified": false
+    },
+    {
+      "variant": "electron-bot",
+      "target": "esp32s3",
+      "status": "wired_unverified",
+      "upstream_codecs": [
+        "NoAudioCodecSimplex"
+      ],
+      "source_board": "electron-bot",
+      "hardware_verified": false
+    },
+    {
+      "variant": "sp-esp32-s3-1.28-box",
+      "target": "esp32s3",
+      "status": "wired_unverified",
+      "upstream_codecs": [
+        "Es8311AudioCodec"
+      ],
+      "source_board": "spotpear/sp-esp32-s3-1.28-box",
+      "hardware_verified": false
+    },
+    {
+      "variant": "magiclick-c3-v2",
+      "target": "esp32c3",
+      "status": "wired_unverified",
+      "upstream_codecs": [
+        "Es8311AudioCodec"
+      ],
+      "source_board": "magiclick/c3-v2",
+      "hardware_verified": false
+    },
+    {
+      "variant": "esp32-s3-lcd-0.85",
+      "target": "esp32s3",
+      "status": "wired_unverified",
+      "upstream_codecs": [
+        "BoxAudioCodec"
+      ],
+      "source_board": "waveshare/esp32-s3-lcd-0.85",
+      "hardware_verified": false
+    },
+    {
+      "variant": "esp32-s3-touch-lcd-1.54",
+      "target": "esp32s3",
+      "status": "wired_unverified",
+      "upstream_codecs": [
+        "BoxAudioCodec"
+      ],
+      "source_board": "waveshare/esp32-s3-touch-lcd-1.54",
+      "hardware_verified": false
+    },
+    {
+      "variant": "esp-hi",
+      "target": "esp32c3",
+      "status": "wired_unverified",
+      "upstream_codecs": [],
+      "source_board": "espressif/esp-hi",
+      "hardware_verified": false
+    },
+    {
+      "variant": "esp-sensairshuttle",
+      "target": "esp32c5",
+      "status": "wired_unverified",
+      "upstream_codecs": [],
+      "source_board": "espressif/esp-sensairshuttle",
+      "hardware_verified": false
+    },
+    {
+      "variant": "atk-dnesp32s3",
+      "target": "esp32s3",
+      "status": "wired_unverified",
+      "upstream_codecs": [
+        "Es8388AudioCodec"
+      ],
+      "source_board": "alientek/atk-dnesp32s3",
+      "hardware_verified": false
+    },
+    {
+      "variant": "atoms3-echo-base",
+      "target": "esp32s3",
+      "status": "wired_unverified",
+      "upstream_codecs": [
+        "Es8311AudioCodec"
+      ],
+      "source_board": "m5stack/atoms3-echo-base",
+      "hardware_verified": false
+    },
+    {
+      "variant": "atoms3r-echo-base",
+      "target": "esp32s3",
+      "status": "wired_unverified",
+      "upstream_codecs": [
+        "Es8311AudioCodec"
+      ],
+      "source_board": "m5stack/atoms3r-echo-base",
+      "hardware_verified": false
+    },
+    {
+      "variant": "atoms3r-echo-pyramid",
+      "target": "esp32s3",
+      "status": "wired_unverified",
+      "upstream_codecs": [],
+      "source_board": "m5stack/atoms3r-echo-pyramid",
+      "hardware_verified": false
+    },
+    {
+      "variant": "lilygo-t-cameraplus-s3",
+      "target": "esp32s3",
+      "status": "wired_unverified",
+      "upstream_codecs": [],
+      "source_board": "lilygo/t-cameraplus-s3",
+      "hardware_verified": false
+    },
+    {
+      "variant": "lilygo-t-cameraplus-s3-v1.2",
+      "target": "esp32s3",
+      "status": "wired_unverified",
+      "upstream_codecs": [],
+      "source_board": "lilygo/t-cameraplus-s3",
+      "hardware_verified": false
+    },
+    {
+      "variant": "zhengchen-cam",
+      "target": "esp32s3",
+      "status": "wired_unverified",
+      "upstream_codecs": [
+        "BoxAudioCodec"
+      ],
+      "source_board": "zhengchen/cam",
+      "hardware_verified": false
+    },
+    {
+      "variant": "zhengchen-cam-ml307",
+      "target": "esp32s3",
+      "status": "wired_unverified",
+      "upstream_codecs": [
+        "BoxAudioCodec"
+      ],
+      "source_board": "zhengchen/cam-ml307",
+      "hardware_verified": false
+    },
+    {
+      "variant": "m5stack-stick-s3",
+      "target": "esp32s3",
+      "status": "wired_unverified",
+      "upstream_codecs": [
+        "Es8311AudioCodec"
+      ],
+      "source_board": "m5stack/stick-s3",
+      "hardware_verified": false
+    },
+    {
+      "variant": "yunliao-s3",
+      "target": "esp32s3",
+      "status": "wired_unverified",
+      "upstream_codecs": [
+        "Es8388AudioCodec"
+      ],
+      "source_board": "yunliao-s3",
+      "hardware_verified": false
+    },
+    {
+      "variant": "bread-compact-nt26",
+      "target": "esp32s3",
+      "status": "wired_unverified",
+      "upstream_codecs": [
+        "NoAudioCodecDuplex",
+        "NoAudioCodecSimplex"
+      ],
+      "source_board": "bread-compact-nt26",
+      "hardware_verified": false
+    },
+    {
+      "variant": "magiclick-2p4",
+      "target": "esp32s3",
+      "status": "wired_unverified",
+      "upstream_codecs": [
+        "Es8311AudioCodec"
+      ],
+      "source_board": "magiclick/2p4",
+      "hardware_verified": false
+    },
+    {
+      "variant": "magiclick-c3",
+      "target": "esp32c3",
+      "status": "wired_unverified",
+      "upstream_codecs": [
+        "Es8311AudioCodec"
+      ],
+      "source_board": "magiclick/c3",
+      "hardware_verified": false
+    },
+    {
+      "variant": "xingzhi-cube-0.85tft-wifi",
+      "target": "esp32s3",
+      "status": "wired_unverified",
+      "upstream_codecs": [
+        "NoAudioCodecSimplex"
+      ],
+      "source_board": "nologo/xingzhi-cube-0.85tft-wifi",
+      "hardware_verified": false
+    },
+    {
+      "variant": "xingzhi-cube-0.85tft-ml307",
+      "target": "esp32s3",
+      "status": "wired_unverified",
+      "upstream_codecs": [
+        "NoAudioCodecSimplex"
+      ],
+      "source_board": "nologo/xingzhi-cube-0.85tft-ml307",
+      "hardware_verified": false
+    },
+    {
+      "variant": "aipi-lite",
+      "target": "esp32s3",
+      "status": "wired_unverified",
+      "upstream_codecs": [
+        "Es8311AudioCodec"
+      ],
+      "source_board": "xorigin/aipi-lite",
+      "hardware_verified": false
+    },
+    {
+      "variant": "esp32-s3-spi-4.0",
+      "target": "esp32s3",
+      "status": "wired_unverified",
+      "upstream_codecs": [
+        "Es8311AudioCodec"
+      ],
+      "source_board": "quandong/esp32-s3-spi-4.0",
+      "hardware_verified": false
+    },
+    {
+      "variant": "esp32-c6-touch-amoled-1.43",
+      "target": "esp32c6",
+      "status": "wired_unverified",
+      "upstream_codecs": [
+        "BoxAudioCodec"
+      ],
+      "source_board": "waveshare/esp32-c6-touch-amoled-1.43",
+      "hardware_verified": false
+    },
+    {
+      "variant": "esp32-c6-touch-amoled-1.8",
+      "target": "esp32c6",
+      "status": "wired_unverified",
+      "upstream_codecs": [
+        "Es8311AudioCodec"
+      ],
+      "source_board": "waveshare/esp32-c6-touch-amoled-1.8",
+      "hardware_verified": false
+    },
+    {
+      "variant": "esp32-s3-touch-amoled-1.8",
+      "target": "esp32s3",
+      "status": "wired_unverified",
+      "upstream_codecs": [
+        "Es8311AudioCodec"
+      ],
+      "source_board": "waveshare/esp32-s3-touch-amoled-1.8",
+      "hardware_verified": false
+    },
+    {
+      "variant": "esp32-s3-touch-amoled-2.06",
+      "target": "esp32s3",
+      "status": "wired_unverified",
+      "upstream_codecs": [
+        "BoxAudioCodec"
+      ],
+      "source_board": "waveshare/esp32-s3-touch-amoled-2.06",
+      "hardware_verified": false
+    },
+    {
+      "variant": "esp32-c6-touch-amoled-1.32",
+      "target": "esp32c6",
+      "status": "wired_unverified",
+      "upstream_codecs": [
+        "Es8311AudioCodec"
+      ],
+      "source_board": "waveshare/esp32-c6-touch-amoled-1.32",
+      "hardware_verified": false
+    },
+    {
+      "variant": "esp32-s3-touch-amoled-1.32",
+      "target": "esp32s3",
+      "status": "wired_unverified",
+      "upstream_codecs": [
+        "Es8311AudioCodec"
+      ],
+      "source_board": "waveshare/esp32-s3-touch-amoled-1.32",
+      "hardware_verified": false
+    },
+    {
+      "variant": "esp32-s3-touch-amoled-1.43c",
+      "target": "esp32s3",
+      "status": "wired_unverified",
+      "upstream_codecs": [
+        "BoxAudioCodec"
+      ],
+      "source_board": "waveshare/esp32-s3-touch-amoled-1.43c",
+      "hardware_verified": false
+    },
+    {
+      "variant": "esp32-c6-touch-amoled-2.06",
+      "target": "esp32c6",
+      "status": "wired_unverified",
+      "upstream_codecs": [
+        "BoxAudioCodec"
+      ],
+      "source_board": "waveshare/esp32-c6-touch-amoled-2.06",
+      "hardware_verified": false
+    },
+    {
+      "variant": "esp32-c6-touch-amoled-2.16",
+      "target": "esp32c6",
+      "status": "wired_unverified",
+      "upstream_codecs": [
+        "BoxAudioCodec"
+      ],
+      "source_board": "waveshare/esp32-c6-touch-amoled-2.16",
+      "hardware_verified": false
+    },
+    {
+      "variant": "atk-dnesp32s3-box0",
+      "target": "esp32s3",
+      "status": "wired_unverified",
+      "upstream_codecs": [
+        "Es8311AudioCodec"
+      ],
+      "source_board": "alientek/atk-dnesp32s3-box0",
+      "hardware_verified": false
+    },
+    {
+      "variant": "movecall-moji2-esp32c5",
+      "target": "esp32c5",
+      "status": "wired_unverified",
+      "upstream_codecs": [
+        "Es8311AudioCodec"
+      ],
+      "source_board": "movecall/moji2-esp32c5",
+      "hardware_verified": false
+    },
+    {
+      "variant": "esp32-s3-cam-1.83",
+      "target": "esp32s3",
+      "status": "wired_unverified",
+      "upstream_codecs": [
+        "BoxAudioCodec"
+      ],
+      "source_board": "waveshare/esp32-s3-cam",
+      "hardware_verified": false
+    },
+    {
+      "variant": "esp32-s3-cam-2",
+      "target": "esp32s3",
+      "status": "wired_unverified",
+      "upstream_codecs": [
+        "BoxAudioCodec"
+      ],
+      "source_board": "waveshare/esp32-s3-cam",
+      "hardware_verified": false
+    },
+    {
+      "variant": "esp32-s3-cam-2.8",
+      "target": "esp32s3",
+      "status": "wired_unverified",
+      "upstream_codecs": [
+        "BoxAudioCodec"
+      ],
+      "source_board": "waveshare/esp32-s3-cam",
+      "hardware_verified": false
+    },
+    {
+      "variant": "esp32-s3-cam-3.5",
+      "target": "esp32s3",
+      "status": "wired_unverified",
+      "upstream_codecs": [
+        "BoxAudioCodec"
+      ],
+      "source_board": "waveshare/esp32-s3-cam",
+      "hardware_verified": false
+    },
+    {
+      "variant": "esp32-c6-touch-amoled-1.8-v2",
+      "target": "esp32c6",
+      "status": "wired_unverified",
+      "upstream_codecs": [
+        "Es8311AudioCodec"
+      ],
+      "source_board": "waveshare/esp32-c6-touch-amoled-1.8-v2",
+      "hardware_verified": false
+    },
+    {
+      "variant": "esp32-s3-touch-amoled-1.75",
+      "target": "esp32s3",
+      "status": "wired_unverified",
+      "upstream_codecs": [
+        "BoxAudioCodec"
+      ],
+      "source_board": "waveshare/esp32-s3-touch-amoled-1.75",
+      "hardware_verified": false
+    },
+    {
+      "variant": "esp32-s3-touch-amoled-1.75c",
+      "target": "esp32s3",
+      "status": "wired_unverified",
+      "upstream_codecs": [
+        "BoxAudioCodec"
+      ],
+      "source_board": "waveshare/esp32-s3-touch-amoled-1.75",
+      "hardware_verified": false
+    },
+    {
+      "variant": "esp32-s3-touch-amoled-1.8-v2",
+      "target": "esp32s3",
+      "status": "wired_unverified",
+      "upstream_codecs": [
+        "Es8311AudioCodec"
+      ],
+      "source_board": "waveshare/esp32-s3-touch-amoled-1.8-v2",
+      "hardware_verified": false
+    },
+    {
+      "variant": "esp32-s3-touch-amoled-2.16",
+      "target": "esp32s3",
+      "status": "wired_unverified",
+      "upstream_codecs": [
+        "BoxAudioCodec"
+      ],
+      "source_board": "waveshare/esp32-s3-touch-amoled-2.16",
+      "hardware_verified": false
+    },
+    {
+      "variant": "lcdwiki-es3c35p",
+      "target": "esp32s3",
+      "status": "wired_unverified",
+      "upstream_codecs": [
+        "Es8311AudioCodec"
+      ],
+      "source_board": "lcdwiki-es3c35p",
+      "hardware_verified": false
+    },
+    {
+      "variant": "esp32-s3-qspi-3.5",
+      "target": "esp32s3",
+      "status": "wired_unverified",
+      "upstream_codecs": [
+        "Es8311AudioCodec"
+      ],
+      "source_board": "quandong/esp32-s3-qspi-3.5",
+      "hardware_verified": false
+    },
+    {
+      "variant": "guition-jc4827w543",
+      "target": "esp32s3",
+      "status": "wired_unverified",
+      "upstream_codecs": [
+        "NoAudioCodecSimplex"
+      ],
+      "source_board": "guition/jc4827w543",
+      "hardware_verified": false
+    },
+    {
+      "variant": "guition-jc4827w543-ext-amp",
+      "target": "esp32s3",
+      "status": "wired_unverified",
+      "upstream_codecs": [
+        "NoAudioCodecSimplex"
+      ],
+      "source_board": "guition/jc4827w543",
+      "hardware_verified": false
+    },
+    {
+      "variant": "jiuchuan-s3",
+      "target": "esp32s3",
+      "status": "wired_unverified",
+      "upstream_codecs": [
+        "Es8311AudioCodec"
+      ],
+      "source_board": "jiuchuan-s3",
+      "hardware_verified": false
+    },
+    {
+      "variant": "lilygo-t-circle-s3",
+      "target": "esp32s3",
+      "status": "wired_unverified",
+      "upstream_codecs": [],
+      "source_board": "lilygo/t-circle-s3",
+      "hardware_verified": false
+    },
+    {
+      "variant": "lilygo-t-circle-s3-v11",
+      "target": "esp32s3",
+      "status": "wired_unverified",
+      "upstream_codecs": [
+        "NoAudioCodecSimplexPdm"
+      ],
+      "source_board": "lilygo/t-circle-s3-v11",
+      "hardware_verified": false
+    },
+    {
+      "variant": "esp32-c5-touch-lcd-2.8",
+      "target": "esp32c5",
+      "status": "wired_unverified",
+      "upstream_codecs": [
+        "Es8311AudioCodec"
+      ],
+      "source_board": "waveshare/esp32-c5-touch-lcd-2.8",
+      "hardware_verified": false
+    },
+    {
+      "variant": "esp32-c6-touch-lcd-2.8",
+      "target": "esp32c6",
+      "status": "wired_unverified",
+      "upstream_codecs": [
+        "Es8311AudioCodec"
+      ],
+      "source_board": "waveshare/esp32-c6-touch-lcd-2.8",
+      "hardware_verified": false
+    },
+    {
+      "variant": "esp32-s3-touch-lcd-1.46",
+      "target": "esp32s3",
+      "status": "wired_unverified",
+      "upstream_codecs": [
+        "NoAudioCodecSimplex"
+      ],
+      "source_board": "waveshare/esp32-s3-touch-lcd-1.46",
+      "hardware_verified": false
+    },
+    {
+      "variant": "esp32-s3-touch-lcd-1.85",
+      "target": "esp32s3",
+      "status": "wired_unverified",
+      "upstream_codecs": [
+        "NoAudioCodecSimplex"
+      ],
+      "source_board": "waveshare/esp32-s3-touch-lcd-1.85",
+      "hardware_verified": false
+    },
+    {
+      "variant": "esp32-s3-touch-lcd-1.85b",
+      "target": "esp32s3",
+      "status": "wired_unverified",
+      "upstream_codecs": [
+        "BoxAudioCodec"
+      ],
+      "source_board": "waveshare/esp32-s3-touch-lcd-1.85b",
+      "hardware_verified": false
+    },
+    {
+      "variant": "esp32-s3-touch-lcd-1.85c",
+      "target": "esp32s3",
+      "status": "wired_unverified",
+      "upstream_codecs": [
+        "BoxAudioCodec",
+        "NoAudioCodecSimplex"
+      ],
+      "source_board": "waveshare/esp32-s3-touch-lcd-1.85c",
+      "hardware_verified": false
+    },
+    {
+      "variant": "esp32-s3-touch-lcd-3.49",
+      "target": "esp32s3",
+      "status": "wired_unverified",
+      "upstream_codecs": [
+        "BoxAudioCodec"
+      ],
+      "source_board": "waveshare/esp32-s3-touch-lcd-3.49",
+      "hardware_verified": false
+    },
+    {
+      "variant": "esp32-s3-touch-lcd-3.49-v2",
+      "target": "esp32s3",
+      "status": "wired_unverified",
+      "upstream_codecs": [
+        "BoxAudioCodec"
+      ],
+      "source_board": "waveshare/esp32-s3-touch-lcd-3.49-v2",
+      "hardware_verified": false
+    },
+    {
+      "variant": "cyber-vocat-v2.0",
+      "target": "esp32s3",
+      "status": "wired_unverified",
+      "upstream_codecs": [
+        "BoxAudioCodec"
+      ],
+      "source_board": "cyberai/cyber-vocat-v2.0",
+      "hardware_verified": false
+    },
+    {
+      "variant": "atk-dnesp32s3-box",
+      "target": "esp32s3",
+      "status": "wired_unverified",
+      "upstream_codecs": [
+        "Es8311AudioCodec",
+        "NoAudioCodec"
+      ],
+      "source_board": "alientek/atk-dnesp32s3-box",
+      "hardware_verified": false
+    },
+    {
+      "variant": "atk-dnesp32s3-box2-wifi",
+      "target": "esp32s3",
+      "status": "wired_unverified",
+      "upstream_codecs": [
+        "Es8389AudioCodec"
+      ],
+      "source_board": "alientek/atk-dnesp32s3-box2-wifi",
+      "hardware_verified": false
+    },
+    {
+      "variant": "atk-dnesp32s3-box2-4g",
+      "target": "esp32s3",
+      "status": "wired_unverified",
+      "upstream_codecs": [
+        "Es8389AudioCodec"
+      ],
+      "source_board": "alientek/atk-dnesp32s3-box2-4g",
+      "hardware_verified": false
+    },
+    {
+      "variant": "chd-esp32s3-box-lcd35",
+      "target": "esp32s3",
+      "status": "wired_unverified",
+      "upstream_codecs": [
+        "BoxAudioCodec"
+      ],
+      "source_board": "chd/chd-esp32s3-box",
+      "hardware_verified": false
+    },
+    {
+      "variant": "wk-esp32s3-dev",
+      "target": "esp32s3",
+      "status": "wired_unverified",
+      "upstream_codecs": [
+        "NoAudioCodecDuplex",
+        "NoAudioCodecSimplex"
+      ],
+      "source_board": "wk-esp32s3-dev",
+      "hardware_verified": false
+    },
+    {
+      "variant": "otto-robot",
+      "target": "esp32s3",
+      "status": "wired_unverified",
+      "upstream_codecs": [
+        "NoAudioCodecDuplex",
+        "NoAudioCodecSimplex"
+      ],
+      "source_board": "otto-robot",
+      "hardware_verified": false
+    },
+    {
+      "variant": "m5stack-core-s3",
+      "target": "esp32s3",
+      "status": "wired_unverified",
+      "upstream_codecs": [],
+      "source_board": "m5stack/core-s3",
+      "hardware_verified": false
+    },
+    {
+      "variant": "stackchan",
+      "target": "esp32s3",
+      "status": "wired_unverified",
+      "upstream_codecs": [],
+      "source_board": "m5stack/stackchan",
+      "hardware_verified": false
+    },
+    {
+      "variant": "magiclick-2p5",
+      "target": "esp32s3",
+      "status": "wired_unverified",
+      "upstream_codecs": [
+        "Es8311AudioCodec"
+      ],
+      "source_board": "magiclick/2p5",
+      "hardware_verified": false
+    },
+    {
+      "variant": "taiji-pi-s3",
+      "target": "esp32s3",
+      "status": "wired_unverified",
+      "upstream_codecs": [
+        "NoAudioCodecSimplex",
+        "NoAudioCodecSimplexPdm"
+      ],
+      "source_board": "taiji-pi-s3",
+      "hardware_verified": false
+    },
+    {
+      "variant": "taiji-pi-s3-pdm",
+      "target": "esp32s3",
+      "status": "wired_unverified",
+      "upstream_codecs": [
+        "NoAudioCodecSimplex",
+        "NoAudioCodecSimplexPdm"
+      ],
+      "source_board": "taiji-pi-s3",
+      "hardware_verified": false
+    },
+    {
+      "variant": "ai-passport",
+      "target": "esp32c3",
+      "status": "wired_unverified",
+      "upstream_codecs": [
+        "Es8311AudioCodec"
+      ],
+      "source_board": "folotoy/ai-passport",
+      "hardware_verified": false
+    },
+    {
+      "variant": "esp32-s3-touch-lcd-4.3c",
+      "target": "esp32s3",
+      "status": "wired_unverified",
+      "upstream_codecs": [
+        "BoxAudioCodec"
+      ],
+      "source_board": "waveshare/esp32-s3-touch-lcd-4.3c",
+      "hardware_verified": false
+    },
+    {
+      "variant": "esp32-s3-touch-lcd-7c",
+      "target": "esp32s3",
+      "status": "wired_unverified",
+      "upstream_codecs": [],
+      "source_board": "waveshare/esp32-s3-touch-lcd-7c",
+      "hardware_verified": false
+    },
+    {
+      "variant": "esp-s3-lcd-ev-board-1p4",
+      "target": "esp32s3",
+      "status": "wired_unverified",
+      "upstream_codecs": [
+        "BoxAudioCodec"
+      ],
+      "source_board": "espressif/esp32-s3-lcd-ev-board",
+      "hardware_verified": false
+    },
+    {
+      "variant": "esp-s3-lcd-ev-board-1p5",
+      "target": "esp32s3",
+      "status": "wired_unverified",
+      "upstream_codecs": [
+        "BoxAudioCodec"
+      ],
+      "source_board": "espressif/esp32-s3-lcd-ev-board",
+      "hardware_verified": false
+    },
+    {
+      "variant": "esp-s3-lcd-ev-board-2",
+      "target": "esp32s3",
+      "status": "wired_unverified",
+      "upstream_codecs": [
+        "BoxAudioCodec"
+      ],
+      "source_board": "espressif/esp32-s3-lcd-ev-board-2",
+      "hardware_verified": false
+    },
+    {
+      "variant": "esp32-s3-touch-lcd-4b",
+      "target": "esp32s3",
+      "status": "wired_unverified",
+      "upstream_codecs": [
+        "BoxAudioCodec"
+      ],
+      "source_board": "waveshare/esp32-s3-touch-lcd-4b",
+      "hardware_verified": false
+    },
+    {
+      "variant": "df-k10",
+      "target": "esp32s3",
+      "status": "wired_unverified",
+      "upstream_codecs": [],
+      "source_board": "dfrobot/df-k10",
+      "hardware_verified": false
+    },
+    {
+      "variant": "kevin-yuying-313lcd",
+      "target": "esp32s3",
+      "status": "wired_unverified",
+      "upstream_codecs": [
+        "Es8311AudioCodec"
+      ],
+      "source_board": "kevin/yuying-313lcd",
+      "hardware_verified": false
+    },
+    {
+      "variant": "cyber-vocat-v2.1",
+      "target": "esp32s3",
+      "status": "wired_unverified",
+      "upstream_codecs": [
+        "BoxAudioCodec"
+      ],
+      "source_board": "cyberai/cyber-vocat-v2.1",
+      "hardware_verified": false
+    },
+    {
+      "variant": "esp32-s3-audio-board",
+      "target": "esp32s3",
+      "status": "wired_unverified",
+      "upstream_codecs": [
+        "BoxAudioCodec"
+      ],
+      "source_board": "waveshare/esp32-s3-audio-board",
+      "hardware_verified": false
+    },
+    {
+      "variant": "m5stack-stopwatch",
+      "target": "esp32s3",
+      "status": "wired_unverified",
+      "upstream_codecs": [
+        "Es8311AudioCodec"
+      ],
+      "source_board": "m5stack/stopwatch",
+      "hardware_verified": false
+    },
+    {
+      "variant": "esp32s3-korvo2-v3",
+      "target": "esp32s3",
+      "status": "wired_unverified",
+      "upstream_codecs": [
+        "BoxAudioCodec"
+      ],
+      "source_board": "espressif/esp32-s3-korvo-2-v3.0",
+      "hardware_verified": false
+    },
+    {
+      "variant": "esp32-c5-touch-lcd-3.5",
+      "target": "esp32c5",
+      "status": "wired_unverified",
+      "upstream_codecs": [
+        "Es8311AudioCodec"
+      ],
+      "source_board": "waveshare/esp32-c5-touch-lcd-3.5",
+      "hardware_verified": false
+    },
+    {
+      "variant": "esp32-s3-touch-lcd-3.5b",
+      "target": "esp32s3",
+      "status": "wired_unverified",
+      "upstream_codecs": [
+        "Es8311AudioCodec"
+      ],
+      "source_board": "waveshare/esp32-s3-touch-lcd-3.5b",
+      "hardware_verified": false
+    },
+    {
+      "variant": "lilygo-t-display-s3-pro-mvsrlora",
+      "target": "esp32s3",
+      "status": "wired_unverified",
+      "upstream_codecs": [],
+      "source_board": "lilygo/t-display-s3-pro-mvsrlora",
+      "hardware_verified": false
+    },
+    {
+      "variant": "atk-dnesp32s3-box3",
+      "target": "esp32s3",
+      "status": "wired_unverified",
+      "upstream_codecs": [
+        "BoxAudioCodec"
+      ],
+      "source_board": "alientek/atk-dnesp32s3-box3",
+      "hardware_verified": false
+    },
+    {
+      "variant": "esp32-s3-rlcd-4.2",
+      "target": "esp32s3",
+      "status": "wired_unverified",
+      "upstream_codecs": [
+        "BoxAudioCodec"
+      ],
+      "source_board": "waveshare/esp32-s3-rlcd-4.2",
+      "hardware_verified": false
+    },
+    {
+      "variant": "esp32-s3-epaper-1.54-v1",
+      "target": "esp32s3",
+      "status": "wired_unverified",
+      "upstream_codecs": [
+        "Es8311AudioCodec"
+      ],
+      "source_board": "waveshare/esp32-s3-epaper-1.54",
+      "hardware_verified": false
+    },
+    {
+      "variant": "esp32-s3-epaper-1.54-v2",
+      "target": "esp32s3",
+      "status": "wired_unverified",
+      "upstream_codecs": [
+        "Es8311AudioCodec"
+      ],
+      "source_board": "waveshare/esp32-s3-epaper-1.54",
+      "hardware_verified": false
+    },
+    {
+      "variant": "esp32-c6-epaper-1.54",
+      "target": "esp32c6",
+      "status": "wired_unverified",
+      "upstream_codecs": [
+        "Es8311AudioCodec"
+      ],
+      "source_board": "waveshare/esp32-c6-epaper-1.54",
+      "hardware_verified": false
+    },
+    {
+      "variant": "maza-ai-esp32-s3",
+      "target": "esp32s3",
+      "status": "wired_unverified",
+      "upstream_codecs": [
+        "Es8311AudioCodec"
+      ],
+      "source_board": "maza-ai/esp32-s3",
+      "hardware_verified": false
+    },
+    {
+      "variant": "esp32-s3-epaper-3.97",
+      "target": "esp32s3",
+      "status": "wired_unverified",
+      "upstream_codecs": [
+        "Es8311AudioCodec"
+      ],
+      "source_board": "waveshare/esp32-s3-epaper-3.97",
+      "hardware_verified": false
+    },
+    {
+      "variant": "sensecap-watcher",
+      "target": "esp32s3",
+      "status": "wired_unverified",
+      "upstream_codecs": [],
+      "source_board": "sensecap-watcher",
+      "hardware_verified": false
+    },
+    {
+      "variant": "zectrix-s3-epaper-4.2",
+      "target": "esp32s3",
+      "status": "wired_unverified",
+      "upstream_codecs": [
+        "Es8311AudioCodec"
+      ],
+      "source_board": "zectrix/zectrix-s3-epaper-4.2",
+      "hardware_verified": false
+    },
+    {
+      "variant": "esp32-p4-function-ev-board",
+      "target": "esp32p4",
+      "status": "wired_unverified",
+      "upstream_codecs": [
+        "Es8311AudioCodec"
+      ],
+      "source_board": "espressif/esp32-p4-function-ev-board",
+      "hardware_verified": false
+    },
+    {
+      "variant": "esp32-p4x-function-ev-board",
+      "target": "esp32p4",
+      "status": "wired_unverified",
+      "upstream_codecs": [
+        "Es8311AudioCodec"
+      ],
+      "source_board": "espressif/esp32-p4-function-ev-board",
+      "hardware_verified": false
+    },
+    {
+      "variant": "esp32-p4-wifi6-touch-lcd-3.5",
+      "target": "esp32p4",
+      "status": "wired_unverified",
+      "upstream_codecs": [
+        "Es8311AudioCodec"
+      ],
+      "source_board": "waveshare/esp32-p4-wifi6-touch-lcd-3.5",
+      "hardware_verified": false
+    },
+    {
+      "variant": "esp32-p4x-wifi6-touch-lcd-3.5",
+      "target": "esp32p4",
+      "status": "wired_unverified",
+      "upstream_codecs": [
+        "Es8311AudioCodec"
+      ],
+      "source_board": "waveshare/esp32-p4-wifi6-touch-lcd-3.5",
+      "hardware_verified": false
+    },
+    {
+      "variant": "esp32-p4-nano-10.1-a",
+      "target": "esp32p4",
+      "status": "wired_unverified",
+      "upstream_codecs": [
+        "Es8311AudioCodec"
+      ],
+      "source_board": "waveshare/esp32-p4-nano",
+      "hardware_verified": false
+    },
+    {
+      "variant": "esp32-p4x-nano-10.1-a",
+      "target": "esp32p4",
+      "status": "wired_unverified",
+      "upstream_codecs": [
+        "Es8311AudioCodec"
+      ],
+      "source_board": "waveshare/esp32-p4-nano",
+      "hardware_verified": false
+    },
+    {
+      "variant": "esp32-p4-wifi6-touch-lcd-7b",
+      "target": "esp32p4",
+      "status": "wired_unverified",
+      "upstream_codecs": [
+        "BoxAudioCodec"
+      ],
+      "source_board": "waveshare/esp32-p4-wifi6-touch-lcd",
+      "hardware_verified": false
+    },
+    {
+      "variant": "esp32-p4x-wifi6-touch-lcd-7b",
+      "target": "esp32p4",
+      "status": "wired_unverified",
+      "upstream_codecs": [
+        "BoxAudioCodec"
+      ],
+      "source_board": "waveshare/esp32-p4-wifi6-touch-lcd",
+      "hardware_verified": false
+    },
+    {
+      "variant": "esp32-p4-wifi6-touch-lcd-3.4c",
+      "target": "esp32p4",
+      "status": "wired_unverified",
+      "upstream_codecs": [
+        "BoxAudioCodec"
+      ],
+      "source_board": "waveshare/esp32-p4-wifi6-touch-lcd",
+      "hardware_verified": false
+    },
+    {
+      "variant": "esp32-p4x-wifi6-touch-lcd-3.4c",
+      "target": "esp32p4",
+      "status": "wired_unverified",
+      "upstream_codecs": [
+        "BoxAudioCodec"
+      ],
+      "source_board": "waveshare/esp32-p4-wifi6-touch-lcd",
+      "hardware_verified": false
+    },
+    {
+      "variant": "esp32-p4-wifi6-touch-lcd-4c",
+      "target": "esp32p4",
+      "status": "wired_unverified",
+      "upstream_codecs": [
+        "BoxAudioCodec"
+      ],
+      "source_board": "waveshare/esp32-p4-wifi6-touch-lcd",
+      "hardware_verified": false
+    },
+    {
+      "variant": "esp32-p4x-wifi6-touch-lcd-4c",
+      "target": "esp32p4",
+      "status": "wired_unverified",
+      "upstream_codecs": [
+        "BoxAudioCodec"
+      ],
+      "source_board": "waveshare/esp32-p4-wifi6-touch-lcd",
+      "hardware_verified": false
+    },
+    {
+      "variant": "esp32-p4-wifi6-touch-lcd-8",
+      "target": "esp32p4",
+      "status": "wired_unverified",
+      "upstream_codecs": [
+        "BoxAudioCodec"
+      ],
+      "source_board": "waveshare/esp32-p4-wifi6-touch-lcd",
+      "hardware_verified": false
+    },
+    {
+      "variant": "esp32-p4x-wifi6-touch-lcd-8",
+      "target": "esp32p4",
+      "status": "wired_unverified",
+      "upstream_codecs": [
+        "BoxAudioCodec"
+      ],
+      "source_board": "waveshare/esp32-p4-wifi6-touch-lcd",
+      "hardware_verified": false
+    },
+    {
+      "variant": "esp32-p4-wifi6-touch-lcd-10.1",
+      "target": "esp32p4",
+      "status": "wired_unverified",
+      "upstream_codecs": [
+        "BoxAudioCodec"
+      ],
+      "source_board": "waveshare/esp32-p4-wifi6-touch-lcd",
+      "hardware_verified": false
+    },
+    {
+      "variant": "esp32-p4x-wifi6-touch-lcd-10.1",
+      "target": "esp32p4",
+      "status": "wired_unverified",
+      "upstream_codecs": [
+        "BoxAudioCodec"
+      ],
+      "source_board": "waveshare/esp32-p4-wifi6-touch-lcd",
+      "hardware_verified": false
+    },
+    {
+      "variant": "esp32-p4-wifi6-touch-lcd-4b",
+      "target": "esp32p4",
+      "status": "wired_unverified",
+      "upstream_codecs": [
+        "BoxAudioCodec"
+      ],
+      "source_board": "waveshare/esp32-p4-wifi6-touch-lcd",
+      "hardware_verified": false
+    },
+    {
+      "variant": "esp32-p4x-wifi6-touch-lcd-4b",
+      "target": "esp32p4",
+      "status": "wired_unverified",
+      "upstream_codecs": [
+        "BoxAudioCodec"
+      ],
+      "source_board": "waveshare/esp32-p4-wifi6-touch-lcd",
+      "hardware_verified": false
+    },
+    {
+      "variant": "esp32-p4-wifi6-touch-lcd-4.3",
+      "target": "esp32p4",
+      "status": "wired_unverified",
+      "upstream_codecs": [
+        "BoxAudioCodec"
+      ],
+      "source_board": "waveshare/esp32-p4-wifi6-touch-lcd",
+      "hardware_verified": false
+    },
+    {
+      "variant": "esp32-p4x-wifi6-touch-lcd-4.3",
+      "target": "esp32p4",
+      "status": "wired_unverified",
+      "upstream_codecs": [
+        "BoxAudioCodec"
+      ],
+      "source_board": "waveshare/esp32-p4-wifi6-touch-lcd",
+      "hardware_verified": false
+    },
+    {
+      "variant": "esp32-p4-wifi6-touch-lcd-5",
+      "target": "esp32p4",
+      "status": "wired_unverified",
+      "upstream_codecs": [
+        "BoxAudioCodec"
+      ],
+      "source_board": "waveshare/esp32-p4-wifi6-touch-lcd",
+      "hardware_verified": false
+    },
+    {
+      "variant": "esp32-p4x-wifi6-touch-lcd-5",
+      "target": "esp32p4",
+      "status": "wired_unverified",
+      "upstream_codecs": [
+        "BoxAudioCodec"
+      ],
+      "source_board": "waveshare/esp32-p4-wifi6-touch-lcd",
+      "hardware_verified": false
+    },
+    {
+      "variant": "esp32-p4-wifi6-touch-lcd-7",
+      "target": "esp32p4",
+      "status": "wired_unverified",
+      "upstream_codecs": [
+        "BoxAudioCodec"
+      ],
+      "source_board": "waveshare/esp32-p4-wifi6-touch-lcd",
+      "hardware_verified": false
+    },
+    {
+      "variant": "esp32-p4x-wifi6-touch-lcd-7",
+      "target": "esp32p4",
+      "status": "wired_unverified",
+      "upstream_codecs": [
+        "BoxAudioCodec"
+      ],
+      "source_board": "waveshare/esp32-p4-wifi6-touch-lcd",
+      "hardware_verified": false
+    },
+    {
+      "variant": "m5stack-corep4x",
+      "target": "esp32p4",
+      "status": "wired_unverified",
+      "upstream_codecs": [
+        "BoxAudioCodec"
+      ],
+      "source_board": "m5stack/corep4",
+      "hardware_verified": false
+    },
+    {
+      "variant": "m5stack-tab5",
+      "target": "esp32p4",
+      "status": "wired_unverified",
+      "upstream_codecs": [],
+      "source_board": "m5stack/tab5",
+      "hardware_verified": false
+    },
+    {
+      "variant": "m5stack-tab5-p4x",
+      "target": "esp32p4",
+      "status": "wired_unverified",
+      "upstream_codecs": [],
+      "source_board": "m5stack/tab5",
+      "hardware_verified": false
+    },
+    {
+      "variant": "esp-vocat",
+      "target": "esp32s3",
+      "status": "wired_unverified",
+      "upstream_codecs": [
+        "BoxAudioCodec"
+      ],
+      "source_board": "espressif/esp-vocat",
+      "hardware_verified": false
+    },
+    {
+      "variant": "esp32s3-korvo2-v3-rndis",
+      "target": "esp32s3",
+      "status": "wired_unverified",
+      "upstream_codecs": [
+        "BoxAudioCodec"
+      ],
+      "source_board": "espressif/esp32-s3-korvo-2-v3.0-rndis",
+      "hardware_verified": false
+    },
+    {
+      "variant": "xmini-c3-4g",
+      "target": "esp32c3",
+      "status": "wired_unverified",
+      "upstream_codecs": [
+        "Es8311AudioCodec"
+      ],
+      "source_board": "xmini/c3-4g",
+      "hardware_verified": false
+    },
+    {
+      "variant": "esp32-s3-rgb-matrix",
+      "target": "esp32s3",
+      "status": "wired_unverified",
+      "upstream_codecs": [
+        "BoxAudioCodec"
+      ],
+      "source_board": "waveshare/esp32-s3-rgb-matrix",
+      "hardware_verified": false
+    },
+    {
+      "variant": "maza-ai-esp32-s31",
+      "target": "esp32s31",
+      "status": "wired_unverified",
+      "upstream_codecs": [
+        "Es8311AudioCodec"
+      ],
+      "source_board": "maza-ai/esp32-s31",
+      "hardware_verified": false
+    },
+    {
+      "variant": "esp32-s31-korvo-1",
+      "target": "esp32s31",
+      "status": "wired_unverified",
+      "upstream_codecs": [
+        "Es8389AudioCodec"
+      ],
+      "source_board": "espressif/esp32-s31-korvo-1",
+      "hardware_verified": false
+    },
+    {
+      "variant": "esp-mosaico",
+      "target": "esp32s31",
+      "status": "wired_unverified",
+      "upstream_codecs": [
+        "Es8311AudioCodec"
+      ],
+      "source_board": "espressif/esp-mosaico",
+      "hardware_verified": false
+    },
+    {
+      "variant": "bread-compact-wifi-lcd-st7735-80x160",
+      "target": "esp32s3",
+      "status": "wired_unverified",
+      "upstream_codecs": [
+        "NoAudioCodecSimplex"
+      ],
+      "source_board": "xiaoke/bread-compact-st7735",
+      "hardware_verified": false
+    }
+  ]
+}

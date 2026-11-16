@@ -1,0 +1,57 @@
+{
+  "scope": "Production engine preprocessing, diagnostic asserts suppressed for source-path/line comparison only; firmware assertions remain enabled.",
+  "runtime_files_audited": 937,
+  "changed_runtime_files": [
+    "main/audio/engines/afe_audio_engine.cc",
+    "main/audio/engines/afe_audio_engine.h"
+  ],
+  "unchanged_runtime_files": 935,
+  "engine_policy_cases": [
+    {
+      "four_mib": false,
+      "custom_selected": false,
+      "equal_tokens": true,
+      "token_count": 531941,
+      "sha256": "7e2d742b7ab040df56ee31f4b6735c6d218d4bfd08bc85111f01723d81bc3abd"
+    },
+    {
+      "four_mib": false,
+      "custom_selected": true,
+      "equal_tokens": true,
+      "token_count": 531941,
+      "sha256": "7e2d742b7ab040df56ee31f4b6735c6d218d4bfd08bc85111f01723d81bc3abd"
+    },
+    {
+      "four_mib": true,
+      "custom_selected": true,
+      "equal_tokens": true,
+      "token_count": 531941,
+      "sha256": "7e2d742b7ab040df56ee31f4b6735c6d218d4bfd08bc85111f01723d81bc3abd"
+    }
+  ],
+  "hardware_verified": false,
+  "real_sdk_engine_policy_cases": [
+    {
+      "four_mib": false,
+      "custom_selected": false,
+      "equal_tokens": true,
+      "token_count": 641620,
+      "sha256": "7fa2182bac7049cb5ff264889893a70131aec277993333c053df0a2c88658897"
+    },
+    {
+      "four_mib": false,
+      "custom_selected": true,
+      "equal_tokens": true,
+      "token_count": 641620,
+      "sha256": "7fa2182bac7049cb5ff264889893a70131aec277993333c053df0a2c88658897"
+    },
+    {
+      "four_mib": true,
+      "custom_selected": true,
+      "equal_tokens": true,
+      "token_count": 641620,
+      "sha256": "7fa2182bac7049cb5ff264889893a70131aec277993333c053df0a2c88658897"
+    }
+  ],
+  "real_sdk_scope": "Pinned ESP-IDF/compiler and actual final compile_commands; profile selectors overridden for branch comparison only; asserts omitted in this comparison to avoid changed diagnostic paths/line numbers, not in firmware."
+}

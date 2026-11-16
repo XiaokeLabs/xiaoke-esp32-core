@@ -1,0 +1,35 @@
+{
+  "pinned": "a78ca19d5bc9a12ee0853b9f509530276d36aa03",
+  "remote_head": "a73e9a7e266e3196d1368ba46c30bee0d81f0a64",
+  "remote_info": "a73e9a7e266e3196d1368ba46c30bee0d81f0a64\n2026-11-04 23:36:56 +0800\nMerge pull request #2387 from romoss314/feat/bread-compact-s3cam-disable-lcd\n",
+  "changed_board_build_files": [
+    "M\tmain/Kconfig.projbuild",
+    "M\tmain/boards/bread-compact-wifi-s3cam/compact_wifi_board_s3cam.cc",
+    "M\tmain/boards/otto-robot/otto_controller.cc",
+    "M\tmain/boards/otto-robot/otto_emoji_display.cc",
+    "M\tmain/boards/otto-robot/otto_emoji_display.h",
+    "M\tmain/boards/otto-robot/otto_robot.cc",
+    "M\tmain/boards/otto-robot/websocket_control_server.cc"
+  ],
+  "upstream_url": "https://github.com/78/xiaozhi-esp32",
+  "core_exact_variants": 189,
+  "upstream_exact_variants": 200,
+  "core_catalog_sha256": "4d161937b4c975390fd68db847c52d238ff580ee471ad486dce88ae01bb2fa18",
+  "app_upstream_catalog_sha256": "5581df4aa2452ab41f83fad4a265bd83f4ed9d6ddac090bf778bf17af4590cce",
+  "upstream_variants_without_core": [
+    "df-s3-ai-cam",
+    "doit-s3-aibox",
+    "esp-spot-c5",
+    "esp32-s31-function-coreboard-1",
+    "kevin-c3",
+    "eda-super-bear",
+    "atom-echos3r",
+    "atommatrix-echo-base",
+    "atoms3r-cam-m12-echo-base",
+    "xiao-esp32s3-respeaker-flex-circular-48k",
+    "xiao-esp32s3-respeaker-xvf3800"
+  ],
+  "variant_definitions_changed": false,
+  "remote_source_merged": false,
+  "scope": "Align exact board coverage on the common pinned source; hardware/cloud unverified"
+}

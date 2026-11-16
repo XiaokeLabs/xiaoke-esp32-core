@@ -1,0 +1,153 @@
+{
+  "sdk_commit": "9a97f6c54ec638111ce55cd36581b3c192f15207",
+  "checks": [
+    "exact identity",
+    "raw/merged/resource hashes",
+    "full flash size",
+    "factory image match",
+    "ESP appended digest",
+    "App factory region blank"
+  ],
+  "base_packages": [
+    {
+      "variant": "maza-ai-esp32-s31",
+      "target": "esp32s31",
+      "sdk": "v6.1-829-g9a97f6c54e",
+      "raw_size": 1470736,
+      "raw_sha256": "1258e3b67cd05613b13ab016f5652f74647dffd51450d8514da40eecc8553d7b",
+      "base_size": 3698960,
+      "base_sha256": "043a05da5cb8447671c1faf4c108ca0644f0ebafe103ea1413fbfc2a2ef9be70",
+      "recovery_size": 16777216,
+      "recovery_sha256": "dfbab8d33c544b2d6ee058e39d513308249145bf3123bda36576277867c785d9",
+      "hardware_verified": false
+    },
+    {
+      "variant": "esp32-s31-korvo-1",
+      "target": "esp32s31",
+      "sdk": "v6.1-829-g9a97f6c54e",
+      "raw_size": 1493312,
+      "raw_sha256": "f50ba48f95581f2031cf2f6559c4a15166f8f0853cb4bcaa6da5e4653a638888",
+      "base_size": 3721536,
+      "base_sha256": "d2c54dbd0ef85cac24eb8817933789de9879b94198609c81e9e32ccbe9461da3",
+      "recovery_size": 16777216,
+      "recovery_sha256": "9d0f3180a87d371c50ef182209dc213dc3655f9296561a312191da89fc5fb218",
+      "hardware_verified": false
+    },
+    {
+      "variant": "esp-mosaico",
+      "target": "esp32s31",
+      "sdk": "v6.1-829-g9a97f6c54e",
+      "raw_size": 1515040,
+      "raw_sha256": "b1f3987d0cdab5b8b9b6f75fad68af32b315085fc51b363d4221eedea0461fa5",
+      "base_size": 3743264,
+      "base_sha256": "1bda83f3198e10e855ffe4d597424d8096edc88f9c26242ca483bf09689dd33d",
+      "recovery_size": 16777216,
+      "recovery_sha256": "e708d5fe3106dd8fbfbc048bfdc7e785166dd8b377ec6c6b08d30b907af3006e",
+      "hardware_verified": false
+    },
+    {
+      "variant": "freenove-esp32s3-display-2.8-lcd",
+      "target": "esp32s3",
+      "sdk": "v6.1-829-g9a97f6c54e",
+      "raw_size": 1446176,
+      "raw_sha256": "7170d2e9d0a3b6eb8501fae757f57438c1c3df8bd15912fa8d88c1fbce05f32c",
+      "base_size": 3674400,
+      "base_sha256": "18a62aaf22bbceb555d2e34fd59418a89df81cee77532e6d959073f1db493836",
+      "recovery_size": 16777216,
+      "recovery_sha256": "f26dcf7a4632e62482772cd02d7c8cac1dcd1d9290504c68ae518f5167aa9688",
+      "hardware_verified": false
+    },
+    {
+      "variant": "xmini-c3-4g",
+      "target": "esp32c3",
+      "sdk": "v6.1-829-g9a97f6c54e",
+      "raw_size": 1479888,
+      "raw_sha256": "ccda0e837276d76c98761c2fd90268ec18c0f3f3e9edebd2240aaf47c10648c9",
+      "base_size": 3708112,
+      "base_sha256": "d58b619e3ff077e8b91b20fe87bc38507304946e38a992c11a1685b362bb7c0f",
+      "recovery_size": 8388608,
+      "recovery_sha256": "4a9f7747a633e2f7ea502b9378f2cd96b07dfa321848e5e301e92e16c875e9fc",
+      "hardware_verified": false
+    },
+    {
+      "variant": "m5stack-tab5",
+      "target": "esp32p4",
+      "sdk": "v6.1-829-g9a97f6c54e",
+      "raw_size": 1458336,
+      "raw_sha256": "f1fbfc38aa494cd34af48c8500cdc2f51b0284c33252594087b7a163c730394a",
+      "base_size": 3686560,
+      "base_sha256": "333499c800d16ced865572296b67d92a376bf162ae37295da84ab84e742da98d",
+      "recovery_size": 16777216,
+      "recovery_sha256": "14ea6c92d4c00cbbb51e891866f22e6c44110967afbbdef1f2a42cd694a081f3",
+      "hardware_verified": false
+    }
+  ],
+  "app_packages": [
+    {
+      "repository": "xiaoke-xiaozhi-app",
+      "variant": "maza-ai-esp32-s31",
+      "target": "esp32s31",
+      "sdk": "v6.1-829-g9a97f6c54e",
+      "raw_size": 2497664,
+      "raw_sha256": "0c9906634f4a625c3268936ec0c1c2a09ff3231bdb9a94d2fda752bdcd1b5e11",
+      "package_size": 9080781,
+      "package_sha256": "9a8e0e4e43663088b49cdbadacecbc759c80b2b03379849d9e51b32165e3fa73",
+      "hardware_verified": false
+    },
+    {
+      "repository": "xiaoke-xiaozhi-app",
+      "variant": "esp32-s31-korvo-1",
+      "target": "esp32s31",
+      "sdk": "v6.1-829-g9a97f6c54e",
+      "raw_size": 2783120,
+      "raw_sha256": "443fcbc7d64cf0276820186355e7382b8f435fc86e1f792a5736cf100c643eba",
+      "package_size": 11505581,
+      "package_sha256": "213c3e620248762977c564048d8a9a7f79d39aa87004a7992a97ec66b133b25d",
+      "hardware_verified": false
+    },
+    {
+      "repository": "xiaoke-xiaozhi-app",
+      "variant": "esp-mosaico",
+      "target": "esp32s31",
+      "sdk": "v6.1-829-g9a97f6c54e",
+      "raw_size": 2815936,
+      "raw_sha256": "5e5f483dc5a0de5aae2b5a8a2da83682efdd86ef4cf840ea91097b272fe45565",
+      "package_size": 11505581,
+      "package_sha256": "f11ad45c4ff69a69656a0a0625ec15b50a5cdb1f06709f39eed84fb439e6b543",
+      "hardware_verified": false
+    },
+    {
+      "repository": "xiaoke-xiaozhi-app",
+      "variant": "m5stack-tab5",
+      "target": "esp32p4",
+      "sdk": "v6.1-829-g9a97f6c54e",
+      "raw_size": 3407600,
+      "raw_sha256": "4fe8939d266892cf93576c7ced83ca761aa94fdd667114257b431b2b6b6f7054",
+      "package_size": 11505581,
+      "package_sha256": "1fb8a633942519de85c78dd2555fa89109c82f533477391900d73a13b9356451",
+      "hardware_verified": false
+    },
+    {
+      "repository": "xiaoke-nes-app",
+      "variant": "freenove-esp32s3-display-2.8-lcd",
+      "target": "esp32s3",
+      "sdk": "v6.1-829-g9a97f6c54e",
+      "raw_size": 1063408,
+      "raw_sha256": "413cf5a6e82ad035ec874301e95f5a488a56c0aeef1dfa57a219e3cd668a6c69",
+      "package_size": 3291632,
+      "package_sha256": "bd841b002f26ba9b21721fe54a16911a65b37e8bf8e16d4a833351101549ec62",
+      "hardware_verified": false
+    },
+    {
+      "repository": "xiaoke-arcade-app",
+      "variant": "freenove-esp32s3-display-2.8-lcd",
+      "target": "esp32s3",
+      "sdk": "v6.1-829-g9a97f6c54e",
+      "raw_size": 282800,
+      "raw_sha256": "005ffd91720656d8b55bba32fe3f5132f26b8bfd2607c93a63a553e8c24627a4",
+      "package_size": 2511024,
+      "package_sha256": "cefcf32d5ecc7fe8c868a25feccbaabac5d188e88274502882d98864b0ccd933",
+      "hardware_verified": false
+    }
+  ]
+}

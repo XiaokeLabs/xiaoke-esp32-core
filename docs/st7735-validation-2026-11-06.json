@@ -1,0 +1,168 @@
+{
+  "schema_version": 1,
+  "date": "2026-11-06",
+  "board": "bread-compact-wifi-lcd-st7735-80x160",
+  "scope": "new independent Core/App hardware port; Hub directory not accessed",
+  "sdk_commit": "9a97f6c54ec638111ce55cd36581b3c192f15207",
+  "upstream_commit": "a78ca19d5bc9a12ee0853b9f509530276d36aa03",
+  "pinned_upstream_variant_count": 200,
+  "local_variant_count": 1,
+  "core_packages_validated": 190,
+  "app_packages_validated": 198,
+  "app_counts": {
+    "xiaoke-xiaozhi-app": 190,
+    "xiaoke-nes-app": 4,
+    "xiaoke-arcade-app": 4
+  },
+  "coexistence_layouts_checked": 4,
+  "build_scope": {
+    "new_core_boards_built": [
+      "bread-compact-wifi-lcd-st7735-80x160"
+    ],
+    "new_app_boards_built": [
+      "bread-compact-wifi-lcd-st7735-80x160"
+    ],
+    "existing_core_189_binary_and_build_evidence_unchanged": true,
+    "existing_app_197_raw_merged_and_metadata_unchanged": true,
+    "old_all_board_reports_are_historical": true
+  },
+  "firmware": {
+    "core_full": {
+      "file": "xiaoke-esp32-core/dist/bread-compact-wifi-lcd-st7735-80x160/16mb/factory/full.bin",
+      "size": 16777216,
+      "sha256": "d9c53406e6e48dffd35add00be7bade6dab08bf484e1dce2efb490ff876d8281"
+    },
+    "core_recovery": {
+      "file": "xiaoke-esp32-core/dist/bread-compact-wifi-lcd-st7735-80x160/16mb/factory/recovery.json",
+      "size": 604,
+      "sha256": "73bf682086c95c2c4ac6998ea6481ff1caa43b534c3270c15a645e208d169b62"
+    },
+    "app_merged": {
+      "file": "not included in this repository",
+      "size": 9080781,
+      "sha256": "98a370e947c5a0d76b5350303f92bd2e77dffe64ae6d50e17cb43abb90d34780"
+    },
+    "app_manifest": {
+      "file": "not included in this repository",
+      "size": 1358,
+      "sha256": "bd5e2bbbc1fd1312408d48ffaff59d0447bba2340948f3a70f62a47eea32b33d"
+    }
+  },
+  "core_capacity": {
+    "variant": "bread-compact-wifi-lcd-st7735-80x160",
+    "target": "esp32s3",
+    "sdk": "v6.1-829-g9a97f6c54e",
+    "raw_size": 1546656,
+    "raw_sha256": "8a1725310c527498d4ac0ae7b073a957cb95eb2a2bf8d4a487c1215ae691bc8d",
+    "base_size": 3774880,
+    "base_sha256": "3c56a53a31a16ab0a77b1e9cb35e0050dd6712c16a7b36958d988bce444dd076",
+    "factory_size": 1835008,
+    "pool_start": 1966080,
+    "recovery_size": 16777216,
+    "recovery_sha256": "d9c53406e6e48dffd35add00be7bade6dab08bf484e1dce2efb490ff876d8281",
+    "hardware_verified": false,
+    "core_version": "1.1.0",
+    "core_update_version": 1,
+    "factory_growth_reserve": 131072,
+    "factory_headroom": 288352,
+    "source_layout_sha256": "b62b368ed1d0aa0798c4d3f345390a9571819c47e09fe010c469707afd1dae6a",
+    "current_target_source_and_allocation_checked": true,
+    "legacy_2m_envelope_and_allocation_checked": true,
+    "sdk_partition_md5_checked": true,
+    "temporary_slot_bytes": 1572864,
+    "build_evidence_sha256": "2ade32a6de5402a8dc3c397e69fcc3be58eb355b8cc9298f28525ef54c5a1df9"
+  },
+  "native_selected_source_sha256": "73dcbb70977c655376c08bd4dc0dd2582dd1ab2e9c34e82be3d495933623a74f",
+  "native_selected_source_matches_current": true,
+  "tests": {
+    "core_python_passed": 59,
+    "native_upstream_python_passed": 156,
+    "native_integration_python_passed": 28,
+    "core_host_assertions_passed": 451,
+    "new_local_port_tests_included_in_core_59": 4,
+    "voice_profiles_wired": 190,
+    "voice_profiles_pending": 0,
+    "core_ui_host_preview_screens": 13,
+    "preview_framebuffers_identical_with_without_psram": true
+  },
+  "evidence": {
+    "core-packages-st7735-2026-11-06.json": {
+      "file": "docs/core-packages-st7735-2026-11-06.json",
+      "sha256": "02685dea221279e6e1630e7904d8aa6b1f5eba0ec5260a4f35232ac2f1747984"
+    },
+    "app-compatibility-st7735-2026-11-06.json": {
+      "file": "docs/app-compatibility-st7735-2026-11-06.json",
+      "sha256": "723ad99712335ab882fb7db1aaa02ab7ff33e43a97a2d505c73e166faae88a0f"
+    },
+    "voice-port-audit-st7735-2026-11-06.json": {
+      "file": "docs/voice-port-audit-st7735-2026-11-06.json",
+      "sha256": "4e8980ed4687ec8475fdd56995036b42a5c381fe0fd5aa2e7f8eeb4717d866ee"
+    },
+    "st7735-native-build-2026-11-06.json": {
+      "file": "docs/st7735-native-build-2026-11-06.json",
+      "sha256": "3cc7bb3667ec93ab89db2fd62539280af7700cc98ec895935ce6b206331c7920"
+    }
+  },
+  "logs": {
+    "core_build": {
+      "file": "not included in this repository",
+      "sha256": "b08244dc5767b0f195bb2e4d3b45a61731807e5dcc17a07d837cf4048e5f06cd"
+    },
+    "app_build": {
+      "file": "not included in this repository",
+      "sha256": "55a63a5ba9623f766500dbedb1ff477fc3efbbfd172cbe50b69ae4c435c2034e"
+    },
+    "core_python": {
+      "file": "not included in this repository",
+      "sha256": "fab926df80c5cae8e1baa18515d00eefdbfb7633b290beff639136e67b4a2e9d"
+    },
+    "native_python": {
+      "file": "not included in this repository",
+      "sha256": "8837ce9a191211123ba7dae453195a7e8e202c4343f987a06cd0c7d5ef48b192"
+    },
+    "native_integration": {
+      "file": "not included in this repository",
+      "sha256": "5e89409d160b937bdfd926d5537fbebddbdab8bb3ee70209d607c7f612a195d0"
+    },
+    "core_host": {
+      "file": "not included in this repository",
+      "sha256": "bb6501d75daab5b13bd068d82d2f1b141547410403f4f97bfb19e6ea34f8749d"
+    },
+    "voice_audit": {
+      "file": "not included in this repository",
+      "sha256": "71bbc4a6d087be833c516f70b211fe8262e23593f3daaec005332a47fe24ed5c"
+    },
+    "core_packages": {
+      "file": "not included in this repository",
+      "sha256": "0a5d8fd26fbb988e14c4da1be9762a46786f2ce4c146ff0da971e83c9651f649"
+    },
+    "app_packages": {
+      "file": "not included in this repository",
+      "sha256": "6ab543b98805773c0f55db9bf2b8e9ad2ea9df0065ec2195728011ee021af047"
+    },
+    "board_matrix": {
+      "file": "not included in this repository",
+      "sha256": "a072be89e15a48a51e3591876f0b61fe39f8e3aafe7df93f528cabd0ad32735e"
+    }
+  },
+  "acceptance": {
+    "directory": "validation/first-device-2026-11-06",
+    "generated_voice_files": 50,
+    "candidate_cases": 150,
+    "status": "PLANNED_NOT_IMPLEMENTED_OR_EXECUTED",
+    "remote_cases_executed": 0,
+    "coverage": null,
+    "voice_zip_sha256": "6ad3692ff2603a891a2e63eb521d52ca9cd44e19f11d387f93d4e1235d5118ac",
+    "voice_metadata_sha256": "af459b898e8b58d226c830deef6406c045d97b7d0ab44245a27cff6f13c204a2",
+    "candidate_cases_sha256": "ecfe8a60d2eece8a12235b84550e4a3c1dbe8c7a0ba110882304ca68643c30b4",
+    "preview_sha256": "dc26704de3c8ffcd2e56abb83ade84b443a10de0f7a82c891173bab0517d8d3b"
+  },
+  "hardware_verified": false,
+  "physical_screen_offset_color_orientation_verified": false,
+  "live_cloud_verified": false,
+  "flashed": false,
+  "uploaded": false,
+  "deployed": false,
+  "hub_modified": false,
+  "hub_source_read": false
+}

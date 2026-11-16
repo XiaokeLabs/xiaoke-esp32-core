@@ -1,0 +1,43 @@
+{
+  "scope": "Core only: remaining 157 software audio ports; Hub folder untouched",
+  "added_audio_variants": 157,
+  "wired_audio_variants": 189,
+  "pending_native_audio_ports": 0,
+  "sdk_commit": "9a97f6c54ec638111ce55cd36581b3c192f15207",
+  "upstream_commit": "a78ca19d5bc9a12ee0853b9f509530276d36aa03",
+  "builds_passed": 189,
+  "targets": {
+    "esp32s3": 127,
+    "esp32": 6,
+    "esp32c3": 9,
+    "esp32c5": 5,
+    "esp32c6": 12,
+    "esp32p4": 27,
+    "esp32s31": 3
+  },
+  "host_assertions_passed": 451,
+  "python_tests_passed": 39,
+  "native_source_hashes_verified": 649,
+  "source_snapshot_sha256": "b65f4c121b2b9ad14d1139dae0bf589935383f3709ebce043288e82050476b9b",
+  "evidence_sha256": {
+    "docs/voice-matrix-builds-2026-11-05.json": "8074a80d1965f465473b4cb83d29d8f2dddaed1f2f3c231e7acfd05005aeb667",
+    "docs/voice-packages-2026-11-05.json": "9c1927a02eb7298edfc7f64e06ffd7be9b6388dbff08e2ad7f69ceb6ff332ccb",
+    "docs/voice-port-audit-2026-11-05.json": "0a564872868943d206d2f2e16f812203b92a814f4ee1ae743d063d3580baa27b",
+    "docs/voice-source-reuse-2026-11-05.json": "953171bf78407c6f263e2ced3b8c2f50d8a31ebf49501043e3f723b86acc0b16"
+  },
+  "checks": [
+    "Exact board and target/flash/PSRAM builds",
+    "Raw/update/recovery SHA256 and appended image digest",
+    "All factory images match their native application",
+    "157 production profiles and runtime hardware branches",
+    "I2C ownership and codec partial-open cleanup",
+    "FIR passband/alias rejection and chunk continuity",
+    "Native TLS selection and bounded voice transport shutdown",
+    "ML307 baud upgrade acknowledgement and recheck"
+  ],
+  "hardware_verified": false,
+  "live_cloud_verified": false,
+  "flashed": false,
+  "deployed": false,
+  "hub_modified": false
+}

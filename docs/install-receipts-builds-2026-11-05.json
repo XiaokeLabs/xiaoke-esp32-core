@@ -1,0 +1,98 @@
+{
+  "sdk_commit": "9a97f6c54ec638111ce55cd36581b3c192f15207",
+  "checks": [
+    "exact identity",
+    "raw/merged SHA256",
+    "ESP appended digest",
+    "full flash size",
+    "factory image match"
+  ],
+  "base_packages": [
+    {
+      "variant": "freenove-esp32s3-display-2.8-lcd",
+      "target": "esp32s3",
+      "sdk": "v6.1-829-g9a97f6c54e",
+      "raw_size": 1531984,
+      "raw_sha256": "a2a3b53deb2138be42191307a5066d44923ebbfc49b2893cd579fdd6c1fb4edd",
+      "base_size": 3760208,
+      "base_sha256": "c203e3b20e3533d9ca227dc011d4ca49ab2355b335bef6ea9fbe0efc79736c10",
+      "recovery_size": 16777216,
+      "recovery_sha256": "5b2c811b795c5843863cd5e47d6828a22d7e6e3caf19ed1d2c8575e6fde64c79",
+      "hardware_verified": false
+    },
+    {
+      "variant": "magiclick-c3",
+      "target": "esp32c3",
+      "sdk": "v6.1-829-g9a97f6c54e",
+      "raw_size": 1579840,
+      "raw_sha256": "c4f608e79aa23d0574fe66ea2aa9167b2b9b2237fa74361c6857d4896901e3e8",
+      "base_size": 3808064,
+      "base_sha256": "0c08509dabc8cbcd432fba0ec351bccbc72eeb0d3461e639ec019475924c9ecc",
+      "recovery_size": 16777216,
+      "recovery_sha256": "ee4eb1df8f882471d81e16d7e1813b264844cfbe6978567cff8a3b78d9aa5aff",
+      "hardware_verified": false
+    },
+    {
+      "variant": "esp32-s31-korvo-1",
+      "target": "esp32s31",
+      "sdk": "v6.1-829-g9a97f6c54e",
+      "raw_size": 1587088,
+      "raw_sha256": "c9271c93cc7e49d0f1ffa446919949f5020e16ebdc672e522cdf2eb53d2d07ff",
+      "base_size": 3815312,
+      "base_sha256": "fab695cb9232fdced0437a9c5c8a26c7bfdfa6814502ce353edbada52cb4cac5",
+      "recovery_size": 16777216,
+      "recovery_sha256": "678c577454120dca8bf5a3bd3baf41267a6e3e2fb98de27274493e961bc4aae5",
+      "hardware_verified": false
+    },
+    {
+      "variant": "m5stack-tab5",
+      "target": "esp32p4",
+      "sdk": "v6.1-829-g9a97f6c54e",
+      "raw_size": 1470784,
+      "raw_sha256": "b147a648d259b821f2632d2315bc7b62aed5de524440ad55517dfa02f2f37cf0",
+      "base_size": 3699008,
+      "base_sha256": "8531702201736283a7c7892bb4079e92c7682c80f4b85000c69508120d511432",
+      "recovery_size": 16777216,
+      "recovery_sha256": "b2da2bbb98e6572f4dfb810d744d483b0e5744c74c74565a21097b52a657c4c6",
+      "hardware_verified": false
+    }
+  ],
+  "hardware_verified": false,
+  "live_cloud_verified": false,
+  "audio_profiles": [
+    "freenove-esp32s3-display-2.8-lcd",
+    "magiclick-c3",
+    "esp32-s31-korvo-1"
+  ],
+  "source_sha256": {
+    "main/boards/espressif/esp32-s31-korvo-1/base_board.cc": "c56c3b8dd77c6ed9976533e406399fa270c657cc2d59d2774952e59b1166b869",
+    "main/boards/espressif/esp32-s31-korvo-1/board.cmake": "5a2900f37a5e258b3bfa6d838b62f77caf14c2753a3d8f972134dd24cebf4035",
+    "main/boards/espressif/esp32-s31-korvo-1/components.cmake": "63dd1f877eeef7f0f2c69e0c7246938a8bfcedaabf412fada9ae077c5424d45c",
+    "main/boards/espressif/esp32-s31-korvo-1/port.json": "224e65596ac6534d035bc3c90b054938b3ced10f3d5b299da0b21b184ad318be",
+    "main/boards/freenove-esp32s3-display-2.8-lcd/base_board.cc": "5e26accd7501b9f1b203acff2410a7e68b0d31708719280ea6f9ce812007cdd3",
+    "main/boards/freenove-esp32s3-display-2.8-lcd/board.cmake": "52fd7bdd8c77120c77cfd5aa47bf093ac61a93e4359f6a82ee3417f0becc760e",
+    "main/boards/freenove-esp32s3-display-2.8-lcd/components.cmake": "63dd1f877eeef7f0f2c69e0c7246938a8bfcedaabf412fada9ae077c5424d45c",
+    "main/boards/freenove-esp32s3-display-2.8-lcd/port.json": "583db8a15408cd5b81f43e13dd3d14da8237f94f755368df711988ff1315fbbb",
+    "main/boards/m5stack/tab5/base_board.cc": "1bdbdaf9ce1e976523881a9f3e662a4c091b82a3d4ffc3a953d35472323e20a5",
+    "main/boards/m5stack/tab5/board.cmake": "42ba71a1a06126081a1bcf413a749d20d13672ced10f9d3dca3421cd4affcc96",
+    "main/boards/m5stack/tab5/port.json": "290239cbab8646c6b5976a839582df09bd43fe6de3ff4774f0c91b17bb7d5c60",
+    "main/boards/magiclick/c3/base_board.cc": "16d084837dc0e6af1d1d664cdafeaed1f9b711c1c6c93a7c7edc5846945dc2d4",
+    "main/boards/magiclick/c3/board.cmake": "723f9708161d4f440b1c8915f52a0fbca2e4ee53034b8ff5ec1d977b0803f850",
+    "main/boards/magiclick/c3/components.cmake": "bf9a5d8d8bfcb8bd429a918ed9b78907285cb07fec426bf27f04fad76b48c502",
+    "main/boards/magiclick/c3/port.json": "81ce7bbcef9079d234ce123b958812782f6a2a57d5fa379a7dbe8f8f72ea58ae",
+    "main/ui/list_renderer.hpp": "998d159ee3259a3ddec3ede696b449bbe37c466cfc265850a9904b6e4b88349c",
+    "main/ui/manager_ui.cpp": "40d20fec7d6ebe9e41cdb5e75b5c00fba1db643751882655e635775937e1bb94",
+    "main/ui/manager_ui.h": "729dd6fb2c953c4796e63ab5a62940628f58bb309bd9f4ce68962bba037556b5",
+    "main/voice/audio.cpp": "0224b21776e3154a82537398d1ca32b3d8460daf70ac2eb451fdf76403419f63",
+    "main/voice/audio.hpp": "1fc9b69eb62f39ccb4d1077064551cd9a1ec3ffb51535a3437e90cfff28a041e",
+    "main/voice/client.cpp": "de09e34211eaa80f12344721555339cc8c585c7d1c93645cd413afc6fdda71df",
+    "main/voice/client.hpp": "53e37152701bd90a7296dfb504817888886e085fffe9458d0c67968b25ccea2e",
+    "main/voice/hold.hpp": "bb70a61e64107dc0bdfa98574fd8cccfe9915b86ac9876d6fb1282c97b27e32c",
+    "main/CMakeLists.txt": "57b3481d8be54c3c3dfe1d83b683794a19eb514bf90363042948cf7458909086",
+    "main/network/http_client.cpp": "a36042b6dee29af94c2186960dcb61103ed9bbe898a22e9cdcd1cee111db4eaf",
+    "main/network/install_receipts.cpp": "92160f2dc0262872211140b2e6544c89b8e140df2066040b57f0a8dbcfe20391",
+    "main/network/install_receipts.h": "72563e9db6d70d0e689f3ed4064638be7dfd03d80a4f41305c85f588c11ae9ff",
+    "main/network/InstallReceiptQueue.hpp": "f0a3e2c62fda9a43293e050ef1e7703ced834d97a4c3e2a6e539b2a8316430ea"
+  },
+  "purpose": "Installation receipt sender; four representative targets. Existing 32 audio ports and 157 pending ports are unchanged."
+}

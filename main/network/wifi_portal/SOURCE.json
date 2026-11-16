@@ -1,0 +1,26 @@
+{
+  "repository": "https://github.com/78/esp-wifi-connect",
+  "version": "3.3.1",
+  "commit": "cc103899ea8199b0fbf18c9b6e65152d9a92091e",
+  "changes": [
+    "Saved SSIDs rendered as text rather than HTML; no visual or flow changes",
+    "Deterministic gzip storage; HTTP Content-Encoding gzip",
+    "Local provisioning controls and Feather icons integrated in the current page",
+    "Removed the inactive custom OTA URL control and constant advanced-settings flags",
+    "Both pages request the browser system font"
+  ],
+  "files": {
+    "wifi_configuration.html": {
+      "upstream_sha256": "5052565dbcfe6ad200ec93b91a9c5e026b8e0f8eb5c6cd99f6a93e0cb07dfb31",
+      "sha256": "02b279ef26a5bf30ff882914408fecdad18f7b997f0c0d183466cb7de67191be",
+      "bytes": 73811,
+      "gzip_bytes": 16691
+    },
+    "wifi_configuration_done.html": {
+      "upstream_sha256": "f3e5d8a09d16157edc2da9df6d0f6693efb5ca9a89b2bfb7a55dfea2f0debe84",
+      "sha256": "ba70d0b8d4343843077ea2c38467ed1f23c54c8db09f81a5056ee8e9e360ac8d",
+      "bytes": 4439,
+      "gzip_bytes": 1499
+    }
+  }
+}

@@ -1,0 +1,144 @@
+{
+  "scope": "Three formerly over-capacity 4MiB Apps optimized; Core runtime/factory unchanged",
+  "core_version": "1.1.0",
+  "core_software_variants": 189,
+  "native_software_variants": 189,
+  "total_app_packages": 197,
+  "coexistence_layouts": 4,
+  "boards": [
+    {
+      "board": "guition-jc4827w543",
+      "flash_bytes": 4194304,
+      "core_factory_bytes": 1507328,
+      "raw_app_bytes": 2125808,
+      "assets_bytes": 339577,
+      "allocated_bytes": 2465792,
+      "dynamic_pool_bytes": 2555904,
+      "remaining_bytes": 90112,
+      "image_sha256": "f9f6267627a415b355f1c8642f13ea1841cebba69d71f4f06b9259ac070bc9cd",
+      "assets_sha256": "eacd4b87d2985af39e44cc0e5ff74e845a43cbfa92e6b16d819c056535ee052a",
+      "merged_sha256": "516e38d257909744c4604b8a7d6565b2b16d5fd0513d505cb56eb0e0fd632c4c",
+      "metadata_sha256": "f4271c3557e51fe77ce5f055366c8210244aac910376d4fb3a561c65bd550e91",
+      "software_supported": true,
+      "hardware_verified": false,
+      "live_cloud_verified": false
+    },
+    {
+      "board": "guition-jc4827w543-ext-amp",
+      "flash_bytes": 4194304,
+      "core_factory_bytes": 1507328,
+      "raw_app_bytes": 2125952,
+      "assets_bytes": 339577,
+      "allocated_bytes": 2469888,
+      "dynamic_pool_bytes": 2555904,
+      "remaining_bytes": 86016,
+      "image_sha256": "37d8400b72ccfb0e4c945921d36dc6014374b20d0ea33c5285fb1ca30886a58b",
+      "assets_sha256": "eacd4b87d2985af39e44cc0e5ff74e845a43cbfa92e6b16d819c056535ee052a",
+      "merged_sha256": "9c891e6b2ee75abfa078beb138c13576c6edaaa5692731dbcdd8baffeac24b24",
+      "metadata_sha256": "626e768b6f14decd0efde6dcae30c1bf2c5892eab145cc165e43a4d5bfd56f32",
+      "software_supported": true,
+      "hardware_verified": false,
+      "live_cloud_verified": false
+    },
+    {
+      "board": "esp32-s3-epaper-1.54-v1",
+      "flash_bytes": 4194304,
+      "core_factory_bytes": 1441792,
+      "raw_app_bytes": 2120016,
+      "assets_bytes": 481565,
+      "allocated_bytes": 2605056,
+      "dynamic_pool_bytes": 2621440,
+      "remaining_bytes": 16384,
+      "image_sha256": "d0c17839450f0b993451d0a598a95f07aa884ab9b50dcf3ef1c59e452c1094b4",
+      "assets_sha256": "5f2919502b4ea0ce0a20a6a6d179064c68392dcc4a4a40dafda8423fec84c006",
+      "merged_sha256": "885f2ba54816c932d98ccafc1658105fb0382d3777a839eb27b5b3f9d734f744",
+      "metadata_sha256": "d609673e129d0e9a8dd1e35bada28fc8a55b8934954b2191aa986dad2e3d6c9b",
+      "software_supported": true,
+      "hardware_verified": false,
+      "live_cloud_verified": false
+    }
+  ],
+  "resource_checks": {
+    "guition-jc4827w543": {
+      "all_color_emoji_and_other_resources_byte_identical": true,
+      "all_font_glyphs_metrics_maps_kerning_retained": true,
+      "text_size": 16,
+      "text_bpp": 1,
+      "text_coverage_tradeoff": "4bpp antialiasing reduced to 1bpp; faint nonempty glyphs retained",
+      "common_font_glyphs": 6847,
+      "complete_font_bytes_before": 667208,
+      "complete_font_bytes_after": 253988,
+      "factory_unchanged": true,
+      "unused_multinet_absent_from_linked_elf": true,
+      "afe_present_in_linked_elf": true
+    },
+    "guition-jc4827w543-ext-amp": {
+      "all_color_emoji_and_other_resources_byte_identical": true,
+      "all_font_glyphs_metrics_maps_kerning_retained": true,
+      "text_size": 16,
+      "text_bpp": 1,
+      "text_coverage_tradeoff": "4bpp antialiasing reduced to 1bpp; faint nonempty glyphs retained",
+      "common_font_glyphs": 6847,
+      "complete_font_bytes_before": 667208,
+      "complete_font_bytes_after": 253988,
+      "factory_unchanged": true,
+      "unused_multinet_absent_from_linked_elf": true,
+      "afe_present_in_linked_elf": true
+    },
+    "esp32-s3-epaper-1.54-v1": {
+      "entire_assets_byte_identical": true,
+      "wakenet_and_voice_processing_retained": true,
+      "factory_unchanged": true,
+      "text_bpp": 1
+    }
+  },
+  "unchanged_previous_app_packages": {
+    "xiaoke-xiaozhi-app": 186,
+    "xiaoke-nes-app": 4,
+    "xiaoke-arcade-app": 4
+  },
+  "tests": {
+    "upstream_python_156": {
+      "path": "not included in this repository",
+      "sha256": "8fd005e685cfdb1c0529599b3cd5056d2870b3c36d5d595fb82f44a845191d3e"
+    },
+    "app_integration_28": {
+      "path": "not included in this repository",
+      "sha256": "9cb0f21fb85823a4b7fd48efecb8c993365f213a83a96b8e497700c28954415d"
+    },
+    "font_conversion_5": {
+      "path": "not included in this repository",
+      "sha256": "36fdb99105259bea3e277e1c56072b32f88533609999a370070f5b2cf561ad09"
+    },
+    "production_audio_policy_1": {
+      "path": "not included in this repository",
+      "sha256": "04621128c93c4ac72373371b88e0856ad081a21f26d1b8224b44a98ee9bc68b9"
+    },
+    "final_builds_3": {
+      "path": "not included in this repository",
+      "sha256": "8637f7505bbefe9d25f129438cf4f8ab0e76d3934da6bd3fd57a7fe5bf0e3d51"
+    },
+    "all_app_packages_197": {
+      "path": "not included in this repository",
+      "sha256": "1d1f1de8b0573c9af386adf9de5734ab5e40dbc7ed587d0208f040ebc7e31ad5"
+    }
+  },
+  "evidence_sha256": {
+    "xiaozhi-size-optimization-builds-2026-11-06.json": "f0f030362f8c7f31047a67187c92a025d69f14219a1744e61ff1d0906be64777",
+    "app-compatibility-size-optimization-2026-11-06.json": "efbd7795729a837b697cbb8fc7fd1a2c4c354e9217c396d678ba09f97fda375b",
+    "xiaozhi-size-optimization-source-2026-11-06.json": "7d8a8705c5bafd9fc8ff2f6d9ffe2522b0d78ee484683cf92cc13cf2f41d997f",
+    "4m-capacity-validation-optimized-2026-11-06.json": "7086e7dd1db3249bbc59c305121d27b35d06d259f209819c971e9dc1c459c3b6"
+  },
+  "factory_policy_sha256": "00d88bfb43f3ba5d1581038db679340d46251c1216eb66603448ed59b8c64f9f",
+  "hardware_verified": false,
+  "live_cloud_verified": false,
+  "flashed": false,
+  "deployed": false,
+  "hub_modified": false,
+  "limits": [
+    "Adopting compact factory requires full recovery; OTA does not shrink existing factory",
+    "Only 16KiB remains for epaper and 84/88KiB for Guition; larger future Apps can exceed capacity",
+    "Core OTA requires a separate temporary slot; these occupied 4MiB pools may need explicit App uninstall first",
+    "Guition requires an external microphone as documented by its original hardware profile"
+  ]
+}

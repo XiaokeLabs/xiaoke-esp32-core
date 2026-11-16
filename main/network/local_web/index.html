@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>本地安装 App · 小壳基座</title>
+  <link rel="stylesheet" href="style.css">
+  <script type="module" src="install.js"></script>
+</head>
+<body>
+  <main>
+    <header><span>小壳 <b>ESP32</b></span></header>
+    <section id="sign-in">
+      <h1>登录设备</h1>
+      <form id="login">
+        <label class="field">设备 PIN <input id="pin" type="password" inputmode="numeric" maxlength="6" pattern="[0-9]{6}" autocomplete="off" aria-describedby="pin-hint" required></label>
+        <p id="pin-hint">请在设备的「系统信息」查看 6 位 PIN。每次提交登录，成功或失败都会换码。</p>
+        <p id="login-status" role="status"></p>
+        <button type="submit">登录</button>
+      </form>
+    </section>
+    <section id="workspace" hidden>
+      <h1>本地安装 App</h1>
+      <p>选择同一板型和版本的 App BIN 与安装清单。文件通过当前 Wi‑Fi 传给这台小壳设备。</p>
+      <form id="install">
+        <label class="field">
+          <span id="binary-label">App BIN</span>
+          <span class="file-row">
+            <span class="file-name" aria-hidden="true">未选择</span>
+            <span class="file-action" aria-hidden="true">选择文件</span>
+            <input id="binary" type="file" accept=".bin" aria-labelledby="binary-label" required>
+          </span>
+        </label>
+        <label class="field">
+          <span id="manifest-label">安装清单</span>
+          <span class="file-row">
+            <span class="file-name" aria-hidden="true">未选择</span>
+            <span class="file-action" aria-hidden="true">选择文件</span>
+            <input id="manifest" type="file" accept=".json,application/json" aria-labelledby="manifest-label" required>
+          </span>
+        </label>
+        <p id="package" hidden></p>
+        <button type="submit" disabled>上传并安装</button>
+        <progress max="100" aria-label="安装进度" hidden></progress>
+        <p id="status" role="status">请先选择文件。</p>
+      </form>
+    </section>
+  </main>
+</body>
+</html>

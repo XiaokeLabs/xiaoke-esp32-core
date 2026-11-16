@@ -1,0 +1,198 @@
+name: Build every implemented Base variant
+
+on:
+  workflow_dispatch:
+    inputs:
+      full_ui_matrix:
+        description: Build every supported language and theme for each board
+        type: boolean
+        default: false
+  pull_request:
+    paths:
+      - main/**
+      - components/**
+      - contracts/**
+      - catalog/base-boards.json
+      - catalog/base-board-reviews.json
+      - catalog/xiaozhi-boards.json
+      - catalog/local-boards.json
+      - catalog/factory-budgets.json
+      - catalog/button-names.json
+      - catalog/core-acceptance.json
+      - catalog/device-spec-tests.json
+      - catalog/apple-style.json
+      - docs/device-ui/requirements.zh-CN.md
+      - docs/device-ui/core-acceptance.zh-CN.md
+      - docs/device-ui/240x240-acceptance.zh-CN.md
+      - docs/business-tree.zh-CN.md
+      - host_test/**
+      - i18n/**
+      - scripts/**
+      - sdkconfig.defaults
+      - CMakeLists.txt
+      - .github/workflows/build-base.yml
+  push:
+    branches: [main, master]
+
+permissions:
+  contents: read
+
+jobs:
+  matrix:
+    runs-on: ubuntu-latest
+    outputs:
+      variants: ${{ steps.catalog.outputs.variants }}
+    steps:
+      - uses: actions/checkout@v4
+      - id: catalog
+        run: |
+          python3 scripts/validate_base_board_matrix.py
+          python3 - <<'PY'
+          import json, os
+          from pathlib import Path
+          catalog = json.loads(Path('catalog/base-boards.json').read_text())
+          variants = [v['name'] for v in catalog['variants'] if v.get('sdk_compatible', False)]
+          with open(os.environ['GITHUB_OUTPUT'], 'a') as output:
+              output.write('variants=' + json.dumps(variants, separators=(',', ':')) + '\n')
+          PY
+
+  verify-core-business:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install host test dependencies
+        run: sudo apt-get update && sudo apt-get install -y clang llvm g++ make libcjson-dev libssl-dev pkg-config python3-pil zlib1g-dev
+      - name: Exercise the Core business branches
+        run: |
+          mkdir -p core-acceptance
+          ./host_test/run.sh
+          /usr/bin/python3 scripts/run_core_acceptance.py --jobs 2 --output core-acceptance
+          /usr/bin/python3 scripts/verify_device_spec_coverage.py \
+            --business-evidence core-acceptance/core-acceptance.json --output core-acceptance/device-spec.json
+      - uses: actions/upload-artifact@v4
+        if: ${{ !cancelled() }}
+        with:
+          name: core-acceptance
+          path: core-acceptance/
+          if-no-files-found: error
+
+  verify-upstream-board-identity:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - id: lock
+        name: Read the upstream hardware revision
+        run: |
+          python3 - <<'PY'
+          import json, os
+          with open(os.environ['GITHUB_OUTPUT'], 'a') as out:
+              out.write('revision=' + json.load(open('contracts/sdk-lock.json'))['upstream_commit'] + '\n')
+          PY
+      - uses: actions/checkout@v4
+        with:
+          repository: 78/xiaozhi-esp32
+          ref: ${{ steps.lock.outputs.revision }}
+          path: upstream-board-source
+          persist-credentials: false
+      - name: Compare board identities and report hardware fields
+        run: python3 scripts/verify_upstream_board_hardware.py --upstream upstream-board-source --output hardware-evidence/upstream.json
+      - uses: actions/upload-artifact@v4
+        if: ${{ !cancelled() }}
+        with:
+          name: upstream-board-evidence
+          path: hardware-evidence/upstream.json
+          if-no-files-found: error
+
+  verify-ui-acceptance:
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        locale: [en, zh-CN, ja, zh-TW, ko, de, fr, es, pt-BR, ru]
+        theme: [light, dark]
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install host render dependencies
+        run: sudo apt-get update && sudo apt-get install -y g++ zlib1g-dev python3-pil
+      - name: Check all applicable frames, elements and glyphs
+        run: |
+          /usr/bin/python3 scripts/render_ui_preview.py --acceptance all --touch-target-audit \
+            --locale ${{ matrix.locale }} --theme ${{ matrix.theme }} \
+            --jobs 2 --output ui-acceptance
+      - name: Check Apple-style conformance
+        run: |
+          /usr/bin/python3 scripts/device_style.py --capture ui-acceptance/* \
+            --output ui-acceptance/apple-style.json
+      - uses: actions/upload-artifact@v4
+        if: ${{ !cancelled() }}
+        with:
+          name: ui-acceptance-${{ matrix.locale }}-${{ matrix.theme }}
+          path: |
+            ui-acceptance/apple-style.json
+            ui-acceptance/*/boards.json
+            ui-acceptance/*/glyph-legibility.json
+            ui-acceptance/*/ui-acceptance.json
+            ui-acceptance/*/ui-acceptance-frames.jsonl.gz
+            ui-acceptance/*/touch-targets.json
+          if-no-files-found: error
+
+  firmware:
+    needs: [matrix, verify-core-business, verify-upstream-board-identity, verify-ui-acceptance]
+    runs-on: ubuntu-latest
+    container: espressif/idf:release-v6.1
+    strategy:
+      fail-fast: false
+      max-parallel: ${{ inputs.full_ui_matrix && 16 || 2 }}
+      matrix:
+        variant: ${{ fromJSON(needs.matrix.outputs.variants) }}
+    env:
+      BASE_VARIANT: ${{ matrix.variant }}
+      FULL_UI_MATRIX: ${{ inputs.full_ui_matrix == true }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: Build exact board and package recovery image
+        shell: bash
+        run: |
+          set -euo pipefail
+          . "$IDF_PATH/export.sh"
+          if [[ "$FULL_UI_MATRIX" != true ]]; then
+            python3 scripts/build_board.py "$BASE_VARIANT"
+            exit
+          fi
+          python3 scripts/build_ui_matrix.py "$BASE_VARIANT" --output "dist/$BASE_VARIANT"
+      - uses: actions/upload-artifact@v4
+        id: packages
+        if: ${{ !cancelled() }}
+        with:
+          name: base-${{ matrix.variant }}
+          path: dist/${{ matrix.variant }}/
+          if-no-files-found: error
+          retention-days: 7
+      - uses: actions/upload-artifact@v4
+        if: ${{ !cancelled() && inputs.full_ui_matrix && steps.packages.outcome == 'success' }}
+        with:
+          name: ui-proof-${{ matrix.variant }}
+          path: dist/${{ matrix.variant }}/**/verification.json
+          if-no-files-found: error
+          retention-days: 7
+
+  verify-ui-matrix:
+    needs: firmware
+    if: ${{ !cancelled() && inputs.full_ui_matrix }}
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with:
+          path: ui-proofs
+          pattern: ui-proof-*
+        continue-on-error: true
+      - name: Check the exact matrix against the package verification receipts
+        run: python3 scripts/build_ui_matrix.py --collect-receipts ui-proofs --output ui-matrix-report
+      - uses: actions/upload-artifact@v4
+        if: ${{ !cancelled() }}
+        with:
+          name: ui-matrix-report
+          path: ui-matrix-report/release-verification.json
+          if-no-files-found: error
+          retention-days: 7

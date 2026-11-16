@@ -1,0 +1,126 @@
+{
+  "upstream_commit": "a78ca19d5bc9a12ee0853b9f509530276d36aa03",
+  "source_board": "m5stack/corep4",
+  "variants": [
+    "m5stack-corep4x"
+  ],
+  "target": "esp32p4",
+  "display": "st7102",
+  "hardware_verified": false,
+  "memory": {
+    "flash_mb": 16,
+    "psram": "hex"
+  },
+  "screen": {
+    "driver": "st7102",
+    "width": 480,
+    "height": 480,
+    "physical_width": 480,
+    "physical_height": 480,
+    "orientation": "native",
+    "orientation_verified": false,
+    "safe_inset_px": 0
+  },
+  "controls": {
+    "kind": "single-button-gesture",
+    "exit_gpio": 0,
+    "navigation": [
+      "buttons"
+    ],
+    "long_press_ms": 3000,
+    "input_verified": false
+  },
+  "network": {
+    "transport": "esp-hosted-sdio",
+    "handoff": "xiaoke_net/nvs",
+    "app_access": "read_only",
+    "credentials_persisted_by_base": true,
+    "coprocessor": "esp32c6",
+    "config_owner": "base",
+    "connection_recreated_by_app": true,
+    "prerequisite": "onboard ESP32-C6 must run compatible ESP-Hosted firmware"
+  },
+  "base_ui_flow": [
+    "store",
+    "installed_apps",
+    "browse_filter_sort",
+    "app_detail",
+    "download_install",
+    "remove_app",
+    "network_setup",
+    "account_pairing",
+    "base_update",
+    "factory_recovery",
+    "app_exit"
+  ],
+  "power": {
+    "startup": "board_adapter",
+    "power_verified": false,
+    "audio_enabled": false
+  },
+  "command_io": {
+    "transport": "native-dsi",
+    "owned_by": "DsiBoard"
+  },
+  "i2c": {
+    "port": 1,
+    "sda": 11,
+    "scl": 9
+  },
+  "hosted_sdio": {
+    "cmd": 44,
+    "clk": 43,
+    "d0": 45,
+    "d1": 46,
+    "d2": 47,
+    "d3": 48,
+    "reset": 42,
+    "reset_active_high": true
+  },
+  "voice": {
+    "profiles": {
+      "m5stack-corep4x": {
+        "codec": "Es8311",
+        "sda": 11,
+        "scl": 9,
+        "mclk": 2,
+        "bclk": 6,
+        "ws": 4,
+        "dout": 3,
+        "din": 5,
+        "pa": -1,
+        "address": 48,
+        "input_codec": "Es7210",
+        "input_address": 128,
+        "input_slots": 4,
+        "input_gain": 30
+      }
+    },
+    "source": "pinned native constructor and exact build config",
+    "hardware_verified": false,
+    "power_switches": {
+      "m5stack-corep4x": [
+        [
+          11,
+          9,
+          79,
+          5,
+          1,
+          1,
+          0,
+          false
+        ],
+        [
+          11,
+          9,
+          79,
+          5,
+          4,
+          4,
+          0,
+          true
+        ]
+      ]
+    }
+  }
+}

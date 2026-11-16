@@ -1,0 +1,77 @@
+{
+  "core_version": "1.1.0",
+  "core_variants": 189,
+  "app_counts": {
+    "xiaoke-xiaozhi-app": 186,
+    "xiaoke-nes-app": 4,
+    "xiaoke-arcade-app": 4
+  },
+  "total_app_packages": 194,
+  "source_sha256": "46ba855256c689e333316abec7bd0685c8e2570a34004f8c3080dbf3116337ba",
+  "factory_tiers_non4m": {
+    "1.75": 169,
+    "2.0": 10
+  },
+  "factory_tiers_4m": {
+    "1.375": 7,
+    "1.5": 1,
+    "1.4375": 2
+  },
+  "non4m_with_smaller_factory": 169,
+  "non4m_minimum_initial_growth_bytes": 131552,
+  "4m_boundaries_unchanged": true,
+  "4m_minimum_current_headroom_bytes": 864,
+  "allocation_scope": "Temporary OTA space allocated on demand; occupied pools may require explicit App removal",
+  "persistent_update": "Verified staging boot -> copy inactive factory -> verify factory -> boot factory -> reclaim staging",
+  "legacy_upgrade": "2MiB source envelope preserved; legacy installed Core record adopted by exact running slot/version",
+  "layout_adoption": "Full recovery only; OTA never moves existing factory boundaries",
+  "tests": {
+    "core_python_55": {
+      "path": "not included in this repository",
+      "sha256": "bdcf0b8a573d9e781ba4133f40e045d70a756fa4bb29ce2439a459e606977938"
+    },
+    "core_transition_preflight_3": {
+      "path": "not included in this repository",
+      "sha256": "0393459d98b6690928b42827a9c8c3fab090cb78f43630359791fb7649ce7819"
+    },
+    "core_host_451": {
+      "path": "not included in this repository",
+      "sha256": "37f01e896f6adcd89503dfb4b9b13a601d58414c905592a39f0189fb2f7e459b"
+    },
+    "native_integration_25": {
+      "path": "not included in this repository",
+      "sha256": "d914401041d040d822fa86cd20b6f13d7d10c24d5f5cc091657ea68401a15ff3"
+    },
+    "core_artifact_gates_189": {
+      "path": "not included in this repository",
+      "sha256": "cf886f6cc44404eb9103e7a6491d9cae4b46c6faa6ffd5f2b51781bc72985bf4"
+    },
+    "app_artifact_gates_194": {
+      "path": "not included in this repository",
+      "sha256": "af2c5347e8c12bc739f2e4723b71665a8678e738ea8755ee4a1fd7b39857e581"
+    },
+    "new_core_accept_legacy_core_reject": {
+      "path": "not included in this repository",
+      "sha256": "f83681c485d7cab850f45d7e1451e670e1f742612227c5aac371941491ed2454"
+    }
+  },
+  "evidence_sha256": {
+    "core-factory-ota-builds-2026-11-06.json": "c77e3a0eaa91e3b6320edb3326dbb378e975045d75d6ee64644a5823a8a0b0b8",
+    "core-factory-ota-packages-2026-11-06.json": "ef673e94eca778ff85a70956a0913ac50567a94278ceeb6b2b4c7111ef0ca018",
+    "app-compatibility-core-ota-2026-11-06.json": "89dbe4e8257bd32989d7515b460cf564991f37fa249fc64ee0723ce66dd3bbc7",
+    "app-source-reuse-core-ota-2026-11-06.json": "3a6b5ed9fca450b057a1f07bc196622a59ff463d87713a1571f992f7195c7d64",
+    "core-binary-sizes-factory-ota-2026-11-06.json": "f3d9d6314756c55c2852544f71e4d63c42c7a5b657cbb0de95e5ff98c32c32cc"
+  },
+  "factory_policy_sha256": "00d88bfb43f3ba5d1581038db679340d46251c1216eb66603448ed59b8c64f9f",
+  "ci_workflow_sha256": "d9f7cdf46d80cba4de71b204782f9142bbedeba9825e643aa28856ac866a4d42",
+  "hardware_verified": false,
+  "live_cloud_verified": false,
+  "flashed": false,
+  "deployed": false,
+  "hub_modified": false,
+  "remaining_capacity_exceptions": [
+    "esp32-s3-epaper-1.54-v1",
+    "guition-jc4827w543",
+    "guition-jc4827w543-ext-amp"
+  ]
+}
